@@ -5,3 +5,5 @@ _site/
 .Rhistory
 .RData
 .DS_Store
+
+/.quarto/

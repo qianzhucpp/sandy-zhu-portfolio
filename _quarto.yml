@@ -4,6 +4,8 @@ project:
 
 website:
   title: "Sandy Zhu | Portfolio"
+  site-url: "https://qianzhucpp.github.io/sandy-zhu-portfolio/"
+  google-analytics: "G-RVSRJ741E8"
   navbar:
     background: "#F5F1EB"
     foreground: "#333333"

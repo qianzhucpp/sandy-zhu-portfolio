@@ -1,5 +1,112 @@
 ---
 title: "Digital Marketing Projects"
+subtitle: "Brand Strategy, E-commerce & Customer Experience"
+toc: true
 ---
 
-Content coming soon.
+This collection showcases my academic projects in brand strategy, digital marketing, e-commerce, and visual communication. Each project explores how creative marketing strategies can address business challenges and improve customer experiences.
+
+## CPP Farm Store
+
+### Omnichannel Marketing Strategy
+
+**Project Type:** Team Project
+
+**Tools:** Shopify, Google Merchant Center, Looker Studio, Canva
+
+### Project Overview
+
+This project focuses on developing an integrated omnichannel marketing strategy for the Cal Poly Pomona Farm Store, connecting online discovery with the physical shopping experience.
+
+### Key Strategies
+
+- Customer journey mapping
+- Shopify e-commerce prototype
+- Integrated gift basket marketing campaign
+- Google Merchant Center recommendations
+- Customer retention strategies
+- Marketing performance measurement
+
+### Business Recommendations
+
+The proposed strategy aims to simplify online ordering, improve product visibility, and connect digital marketing activities with in-store pickup.
+
+---
+
+## Wellness Ranch
+
+### Integrated Digital Marketing Plan
+
+**Project Type:** Team Project
+
+**Focus:** Brand Strategy, Social Media and Nonprofit Marketing
+
+### Project Overview
+
+This project develops a comprehensive digital marketing plan for Wellness Ranch, a nonprofit equine-assisted therapy organization.
+
+### Key Strategies
+
+- SWOT and competitive analysis
+- Market segmentation and brand positioning
+- Email marketing automation
+- Influencer marketing strategy
+- Social media content planning
+- Website and SEO recommendations
+
+### Business Recommendations
+
+The proposed strategies aim to strengthen brand awareness, improve digital visibility, and increase community engagement among potential clients, volunteers, and donors.
+
+---
+
+## Visual Merchandising
+
+### The Changing Face of Retail
+
+**Project Type:** Individual Project
+
+**Focus:** Visual Branding and Consumer Behavior
+
+### Project Overview
+
+This project explores the relationship between visual merchandising, brand perception, and the retail customer experience.
+
+Drawing on my background in interior design, I examine how physical retail environments communicate brand identity and influence consumer behavior.
+
+### Areas of Analysis
+
+- Store layout and customer flow
+- Color psychology
+- Lighting and atmosphere
+- Product presentation
+- Visual brand identity
+- Retail customer experience
+
+### Practical Application
+
+The project applies visual merchandising principles to the CPP Farm Store and proposes opportunities to improve its retail environment.
+
+---
+
+## Beige Theory
+
+### Shopify E-commerce Store
+
+**Project Status:** Work in Progress
+
+**Platform:** Shopify
+
+### Project Overview
+
+Beige Theory is a mock e-commerce store developed to explore the relationship between brand identity, digital merchandising, and online customer experience.
+
+### Project Focus
+
+- Brand identity development
+- E-commerce website design
+- Product presentation
+- Digital merchandising
+- Customer journey optimization
+
+This project is currently under development and will continue to evolve as I expand my knowledge of e-commerce and digital marketing.
