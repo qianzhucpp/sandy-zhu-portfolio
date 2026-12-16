@@ -1,0 +1,38 @@
+project:
+  type: website
+  output-dir: docs
+
+website:
+  title: "Sandy Zhu | Portfolio"
+  navbar:
+    background: "#F5F1EB"
+    foreground: "#333333"
+    left:
+      - href: index.qmd
+        text: Home
+      - href: digital-marketing.qmd
+        text: Digital Marketing
+      - href: marketing-analytics.qmd
+        text: Marketing Analytics
+      - href: resume.qmd
+        text: Resume
+      - text: Technical Projects
+        menu:
+          - href: dashboard.qmd
+            text: Quarto Dashboard
+          - href: css-styling.qmd
+            text: CSS / SCSS
+          - href: listings.qmd
+            text: Quarto Listings
+  page-footer:
+    center: "© 2026 Qian (Sandy) Zhu | Professional Portfolio"
+
+format:
+  html:
+    theme: cosmo
+    css: styles.css
+    toc: true
+    toc-depth: 2
+    smooth-scroll: true
+
+editor: source

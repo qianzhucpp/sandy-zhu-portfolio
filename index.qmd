@@ -1,0 +1,78 @@
+---
+title: "Qian (Sandy) Zhu"
+subtitle: "Marketing Analytics | Brand Strategy | Social Media Marketing"
+image: "sandy portfolio.jpg"
+about:
+  template: trestles
+  image-shape: round
+  image-width: 15em
+toc: false
+---
+
+## About Me
+
+### Where Creativity Meets Data
+
+Hi, I'm Sandy Zhu, a graduate student pursuing a Master of Science in Digital Marketing at Cal Poly Pomona.
+
+With a background in Interior Design from Pratt Institute and professional experience in marketing management, influencer partnerships, livestream commerce, and e-commerce, I bring together creative thinking, business experience, and data-driven insights.
+
+My portfolio showcases selected academic and professional projects that demonstrate my ability to connect marketing strategy, visual communication, and quantitative analysis.
+
+## Career Aspirations
+
+I am interested in pursuing career opportunities in marketing analytics, brand management, and social media marketing.
+
+My goal is to help businesses understand consumer behavior, strengthen brand identity, and develop effective data-driven marketing strategies.
+
+## Education
+
+**California State Polytechnic University, Pomona**
+
+Master of Science in Digital Marketing — In Progress
+
+**Pratt Institute, New York**
+
+Interior Design | 2017–2021
+
+## Professional Experience
+
+- Marketing Manager & Livestreamer — Automotive Industry
+- Business Operations & Influencer Partnership Specialist — Fashion E-commerce
+- Operations Intern — Porsche Sales Center
+
+## Professional Skills
+
+### Digital Marketing
+
+- Brand Strategy and Positioning
+- Social Media Marketing
+- Influencer Partnerships
+- Content Creation
+- E-commerce and Shopify
+- Email Marketing
+- Visual Merchandising
+
+### Marketing Analytics
+
+- R Programming
+- Data Wrangling
+- Statistical Analysis
+- Tableau
+- Google Analytics 4
+- Looker Studio
+- Data Visualization
+- Marketing Research
+
+## Featured Projects
+
+- CPP Farm Store — Omnichannel Marketing Strategy
+- Wellness Ranch — Digital Marketing Plan
+- Visual Merchandising — The Changing Face of Retail
+- Beige Theory — Shopify E-commerce Store (Work in Progress)
+- Used Car Price Analysis with R
+- Meridian CloudOps — B2B Pipeline Analytics Dashboard
+
+## About This Portfolio
+
+This website was developed using Quarto to showcase my professional background, marketing projects, analytical capabilities, and continuous learning in digital marketing.
