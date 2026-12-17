@@ -1,0 +1,476 @@
+---
+title: "Turning Data into Strategy"
+subtitle: "Member Insights from Employees Federal Credit Union"
+author: "Qian (Sandy) Zhu"
+footer: "Sandy Zhu | Marketing Analytics Portfolio"
+format:
+  revealjs:
+    theme: [default, slides.scss]
+    slide-number: true
+    progress: true
+    transition: fade
+    center: false
+    width: 1280
+    height: 720
+    embed-resources: true
+execute:
+  echo: false
+  warning: false
+  message: false
+editor: source
+---
+
+```{r}
+library(tidyverse)
+
+brown <- "#705B49"
+taupe <- "#A89583"
+cream <- "#FAF8F5"
+
+theme_set(
+  theme_minimal(base_size = 20)
+)
+```
+
+## Understanding the Business Challenge
+
+::: {.eyebrow}
+01 / BUSINESS CONTEXT
+:::
+
+**Employees Federal Credit Union (EFCU)**
+
+:::: {.columns}
+
+::: {.column width="50%"}
+
+### Research Objectives
+
+- Understand member satisfaction.
+- Evaluate employee proficiency.
+- Assess operational effectiveness.
+- Identify opportunities for service improvement.
+
+:::
+
+::: {.column width="50%"}
+
+::: {.highlight-box}
+
+### The Business Question
+
+How can EFCU improve member experiences through evidence-based marketing and operational decisions?
+
+:::
+
+:::
+
+::::
+
+## From Data to Business Insights
+
+::: {.eyebrow}
+02 / RESEARCH METHODOLOGY
+:::
+
+:::: {.metric-grid}
+
+::: {.metric-card}
+[128]{.metric-number}
+
+Survey Respondents
+:::
+
+::: {.metric-card}
+[52]{.metric-number}
+
+Variables in Cleaned Dataset
+:::
+
+::: {.metric-card}
+[R]{.metric-number}
+
+Statistical Computing
+:::
+
+::::
+
+### Analytical Framework
+
+```{mermaid}
+flowchart LR
+    A[Data Preparation] --> B[Descriptive Analysis]
+    B --> C[Hypothesis Testing]
+    C --> D[Regression and CFA]
+    D --> E[Business Insights]
+```
+
+::: {.small-text}
+Tools: R, RStudio, Quarto, tidyverse, ggplot2, psych and lavaan.
+:::
+
+## Members Report Favorable Experiences
+
+::: {.eyebrow}
+03 / MEMBER SATISFACTION
+:::
+
+:::: {.metric-grid}
+
+::: {.metric-card}
+[4.07 / 5]{.metric-number}
+
+Overall Member Rating
+:::
+
+::: {.metric-card}
+[4.21 / 5]{.metric-number}
+
+Employee Proficiency
+:::
+
+::: {.metric-card}
+[97.7%]{.metric-number}
+
+Statement Understandability
+:::
+
+::::
+
+```{r}
+#| fig-width: 11
+#| fig-height: 3
+#| out-width: "90%"
+
+tibble(
+  Measure = c(
+    "Employee Courtesy",
+    "Employee Helpfulness",
+    "Employee Professionalism",
+    "Employee Availability"
+  ),
+  Rating = c(4.35, 4.31, 4.08, 4.08)
+) |>
+  ggplot(
+    aes(
+      x = reorder(Measure, Rating),
+      y = Rating
+    )
+  ) +
+  geom_col(fill = taupe, width = 0.6) +
+  geom_text(
+    aes(label = sprintf("%.2f", Rating)),
+    hjust = -0.2
+  ) +
+  coord_flip() +
+  scale_y_continuous(
+    limits = c(0, 5.5),
+    breaks = 0:5
+  ) +
+  labs(
+    x = NULL,
+    y = "Mean Rating"
+  )
+```
+
+## Awareness Does Not Always Lead to Usage
+
+::: {.eyebrow}
+04 / FINANCIAL SERVICE ADOPTION
+:::
+
+:::: {.columns}
+
+::: {.column width="65%"}
+
+```{r}
+#| fig-width: 8
+#| fig-height: 4.5
+
+tibble(
+  Service = c(
+    "Line of Credit",
+    "New Car Loans",
+    "Credit Card",
+    "IRA",
+    "Regular Share Account"
+  ),
+  Awareness = c(
+    1, .961, .883, .727, .352
+  ),
+  Usage = c(
+    .375, .188, .438, .227, .102
+  )
+) |>
+  mutate(
+    Service = reorder(Service, Awareness)
+  ) |>
+  pivot_longer(
+    c(Awareness, Usage),
+    names_to = "Measure",
+    values_to = "Rate"
+  ) |>
+  ggplot(
+    aes(
+      x = Service,
+      y = Rate,
+      fill = Measure
+    )
+  ) +
+  geom_col(
+    position = "dodge",
+    width = 0.7
+  ) +
+  coord_flip() +
+  scale_fill_manual(
+    values = c(
+      "Awareness" = brown,
+      "Usage" = taupe
+    )
+  ) +
+  scale_y_continuous(
+    labels = scales::percent,
+    limits = c(0, 1)
+  ) +
+  labs(
+    x = NULL,
+    y = NULL,
+    fill = NULL
+  ) +
+  theme(
+    legend.position = "bottom"
+  )
+```
+
+:::
+
+::: {.column width="35%"}
+
+### Marketing Opportunity
+
+High awareness does not necessarily translate into product adoption.
+
+EFCU should investigate barriers to usage and develop targeted educational campaigns.
+
+:::
+
+::::
+
+## What Is Associated with Member Satisfaction?
+
+::: {.eyebrow}
+05 / MULTIPLE REGRESSION
+:::
+
+:::: {.columns}
+
+::: {.column width="65%"}
+
+```{r}
+#| fig-width: 8
+#| fig-height: 4.5
+
+tibble(
+  Predictor = c(
+    "Loan Processing Speed",
+    "Meeting Member Needs",
+    "Confidentiality",
+    "Application Simplicity"
+  ),
+  Beta = c(.340, .273, .176, -.074),
+  Significant = c(
+    "Significant",
+    "Significant",
+    "Significant",
+    "Not Significant"
+  )
+) |>
+  ggplot(
+    aes(
+      x = reorder(Predictor, Beta),
+      y = Beta,
+      fill = Significant
+    )
+  ) +
+  geom_col(width = 0.6) +
+  geom_hline(
+    yintercept = 0,
+    linetype = "dashed"
+  ) +
+  geom_text(
+    aes(
+      label = sprintf("%.3f", Beta),
+      hjust = ifelse(
+        Beta > 0, -0.2, 1.2
+      )
+    )
+  ) +
+  coord_flip() +
+  scale_fill_manual(
+    values = c(
+      "Significant" = brown,
+      "Not Significant" = "#D5CCC3"
+    )
+  ) +
+  scale_y_continuous(
+    limits = c(-.15, .43)
+  ) +
+  labs(
+    x = NULL,
+    y = "Standardized Beta",
+    fill = NULL
+  ) +
+  theme(
+    legend.position = "bottom"
+  )
+```
+
+:::
+
+::: {.column width="35%"}
+
+::: {.metric-card}
+[30.06%]{.metric-number}
+
+Explained Variance
+:::
+
+::: {.metric-card}
+[121]{.metric-number}
+
+Complete Observations
+:::
+
+Loan processing speed has the strongest estimated positive association with overall ratings.
+
+:::
+
+::::
+
+::: {.small-text}
+Conventional OLS inference; residual normality is not fully satisfied. Associations do not establish causation.
+:::
+
+## Measurement Quality Matters
+
+::: {.eyebrow}
+06 / CONFIRMATORY FACTOR ANALYSIS
+:::
+
+:::: {.columns}
+
+::: {.column width="50%"}
+
+### Employee Proficiency
+
+::: {.highlight-box}
+
+- Cronbach's Alpha: **.853**
+- Composite Reliability: **.916**
+- AVE: **.734**
+
+Favorable preliminary evidence of reliability and convergent validity.
+
+:::
+
+:::
+
+::: {.column width="50%"}
+
+### Operational Effectiveness
+
+::: {.highlight-box}
+
+- Cronbach's Alpha: **.423**
+- Composite Reliability: **.693**
+- AVE: **.286**
+
+The proposed construct requires further measurement development.
+
+:::
+
+:::
+
+::::
+
+### Key Learning
+
+Successful model convergence does not guarantee measurement validity.
+
+::: {.small-text}
+Overall CFA model fit was poor: CFI = .806; RMSEA = .184; N = 106.
+:::
+
+## From Insights to Action
+
+::: {.eyebrow}
+07 / STRATEGIC RECOMMENDATIONS
+:::
+
+::: {.recommendation}
+**01 - Improve Loan Processing Efficiency**
+
+Review operational bottlenecks and communicate application progress.
+:::
+
+::: {.recommendation}
+**02 - Address Members' Financial Needs**
+
+Identify unmet needs and evaluate existing financial products.
+:::
+
+::: {.recommendation}
+**03 - Strengthen Member Trust**
+
+Communicate financial information protection and privacy practices.
+:::
+
+::: {.recommendation}
+**04 - Encourage Product Adoption**
+
+Investigate awareness-to-usage gaps through targeted research.
+:::
+
+## Connecting Creativity, Data and Strategy
+
+::: {.eyebrow}
+08 / PROFESSIONAL PORTFOLIO
+:::
+
+### Skills Demonstrated
+
+:::: {.columns}
+
+::: {.column width="50%"}
+
+- Marketing Research
+- Statistical Analysis
+- Data Visualization
+- R Programming
+
+:::
+
+::: {.column width="50%"}
+
+- Business Interpretation
+- Quarto Publishing
+- Custom SCSS Styling
+- Strategic Communication
+
+:::
+
+::::
+
+::: {.highlight-box}
+
+[Explore the Interactive Dashboard](dashboard.html)
+
+[View My Professional Portfolio](index.html)
+
+[Case 31 Research Repository](https://github.com/qianzhucpp/case31)
+
+:::
+
+::: {.small-text}
+Source: Case 31, Employees Federal Credit Union. Academic marketing research project using aggregate survey statistics.
+:::

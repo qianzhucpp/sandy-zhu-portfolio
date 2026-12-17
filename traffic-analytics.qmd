@@ -1,0 +1,332 @@
+---
+title: "Website Traffic Analytics"
+subtitle: "Audience Insights and Digital Performance Measurement"
+description: "Google Analytics 4 implementation, website engagement, traffic measurement and optimization strategy."
+toc: true
+execute:
+  echo: false
+  warning: false
+  message: false
+---
+
+```{r}
+library(tidyverse)
+library(gt)
+
+brown <- "#705B49"
+taupe <- "#A89583"
+
+theme_set(theme_minimal(base_size = 14))
+```
+
+## Analytics Overview
+
+Understanding audience behavior is an important part of developing an effective professional portfolio.
+
+I implemented Google Analytics 4 (GA4) to monitor website traffic, evaluate content performance, understand visitor engagement, and identify opportunities for continuous improvement.
+
+::: {.callout-note}
+## Data Collection Status
+
+GA4 tracking was implemented on December 16, 2026.
+
+The following results represent initial realtime tracking validation rather than long-term website performance. The recorded activity may include my own website testing sessions.
+:::
+
+## Key Performance Indicators
+
+:::: {.columns}
+
+::: {.column width="33%"}
+
+::: {.project-card}
+### 3
+
+Active Users
+
+Last 30 Minutes
+:::
+
+:::
+
+::: {.column width="33%"}
+
+::: {.project-card}
+### 3
+
+Page Views
+
+Realtime Snapshot
+:::
+
+:::
+
+::: {.column width="34%"}
+
+::: {.project-card}
+### 9
+
+Recorded Events
+
+Realtime Snapshot
+:::
+
+:::
+
+::::
+
+The user and event metrics were captured in separate realtime screenshots and may reflect slightly different observation windows.
+
+## Google Analytics 4 Implementation
+
+### Tracking Configuration
+
+Google Analytics is integrated into my Quarto website through the `_quarto.yml` configuration file.
+
+```yaml
+website:
+  title: "Sandy Zhu | Portfolio"
+  site-url: "https://qianzhucpp.github.io/sandy-zhu-portfolio/"
+  google-analytics: "G-RVSRJ741E8"
+```
+
+This configuration enables GA4 tracking on supported website pages.
+
+### Measurement Process
+
+```{mermaid}
+flowchart LR
+    A[Portfolio Website] --> B[GA4 Tracking]
+    B --> C[Event Collection]
+    C --> D[Analytics Reports]
+    D --> E[Website Optimization]
+```
+
+## Realtime Website Performance
+
+![GA4 realtime overview captured on December 16, 2026.](images/ga4/realtime-overview.png){width="100%"}
+
+### Initial Findings
+
+- Three active users were recorded within the previous 30 minutes.
+- One active user was recorded within the previous five minutes.
+- GA4 successfully received website activity.
+- Traffic acquisition information was not yet available.
+
+These findings provide preliminary evidence that the tracking implementation is functioning.
+
+However, the limited observation period does not support conclusions about long-term traffic trends or external audience size.
+
+## Website Engagement and Event Tracking
+
+![GA4 realtime page views and event counts.](images/ga4/event-count.png){width="100%"}
+
+### Event Distribution
+
+```{r}
+#| fig-width: 9
+#| fig-height: 4.5
+
+events <- tibble(
+  Event = c(
+    "page_view",
+    "scroll",
+    "session_start",
+    "first_visit",
+    "user_engagement"
+  ),
+  Count = c(3, 2, 2, 1, 1)
+)
+
+ggplot(
+  events,
+  aes(
+    x = reorder(Event, Count),
+    y = Count
+  )
+) +
+  geom_col(
+    fill = taupe,
+    width = 0.65
+  ) +
+  geom_text(
+    aes(label = Count),
+    hjust = -0.2
+  ) +
+  coord_flip() +
+  scale_y_continuous(
+    limits = c(0, 3.6),
+    breaks = 0:3
+  ) +
+  labs(
+    title = "GA4 Event Distribution",
+    subtitle = "Initial realtime tracking validation",
+    x = NULL,
+    y = "Event Count",
+    caption = "Source: Google Analytics 4"
+  )
+```
+
+### Understanding GA4 Events
+
+| Event | Count | Interpretation |
+|:---|---:|:---|
+| page_view | 3 | Website page views |
+| scroll | 2 | Scroll tracking events |
+| session_start | 2 | Session initiation events |
+| first_visit | 1 | First-visit event |
+| user_engagement | 1 | Recorded user engagement event |
+| Total | 9 | Total recorded events |
+
+The presence of different event types demonstrates that GA4 is collecting multiple forms of website interaction.
+
+These event counts should not be interpreted as unique visitor counts or conversion rates.
+
+## Content Performance
+
+```{r}
+#| fig-width: 9
+#| fig-height: 3.5
+
+pages <- tibble(
+  Page = c(
+    "Home Page",
+    "Research Presentation"
+  ),
+  Views = c(2, 1)
+)
+
+ggplot(
+  pages,
+  aes(
+    x = reorder(Page, Views),
+    y = Views
+  )
+) +
+  geom_col(
+    fill = brown,
+    width = 0.55
+  ) +
+  geom_text(
+    aes(label = Views),
+    hjust = -0.2
+  ) +
+  coord_flip() +
+  scale_y_continuous(
+    limits = c(0, 2.5),
+    breaks = 0:2
+  ) +
+  labs(
+    title = "Page Views by Website Content",
+    x = NULL,
+    y = "Page Views",
+    caption = "Source: GA4 Realtime Report"
+  )
+```
+
+The initial report records two views of the home page and one view of the research presentation.
+
+This confirms that activity has been recorded for both pages.
+
+Additional observations are required before determining which portfolio content attracts the most interest.
+
+## KPI Measurement Framework
+
+My long-term analytics strategy focuses on four dimensions of digital performance.
+
+```{r}
+tibble(
+  Dimension = c(
+    "Acquisition",
+    "Audience",
+    "Engagement",
+    "Content Performance",
+    "Conversion",
+    "Retention"
+  ),
+  KPI = c(
+    "Traffic source and medium",
+    "Active users and new users",
+    "Engagement rate and average engagement time",
+    "Page views and project interactions",
+    "Resume downloads and contact clicks",
+    "Returning users"
+  ),
+  Business_Objective = c(
+    "Understand how visitors discover the portfolio",
+    "Evaluate audience reach",
+    "Measure content engagement",
+    "Identify high-interest portfolio projects",
+    "Evaluate professional interest",
+    "Monitor continued audience interest"
+  )
+) |>
+  gt() |>
+  cols_label(
+    Business_Objective = "Business Objective"
+  ) |>
+  tab_header(
+    title = "Portfolio Performance Measurement Plan"
+  ) |>
+  tab_options(
+    table.font.size = px(15),
+    heading.background.color = "#F5F1EB"
+  )
+```
+
+Resume downloads and contact clicks are proposed future conversion measures. They have not yet been validated as configured key events.
+
+## Website Optimization Strategy
+
+### Search Engine Optimization
+
+- Use descriptive page titles and metadata.
+- Maintain a clear website navigation structure.
+- Include relevant marketing and analytics keywords.
+- Provide descriptive alternative text for images.
+- Improve mobile usability and page loading performance.
+
+### Content Optimization
+
+- Monitor which projects receive the most page views.
+- Evaluate engagement with marketing and analytics content.
+- Improve project descriptions and visual presentation.
+- Highlight projects relevant to prospective employers.
+
+### Audience Acquisition
+
+- Share the portfolio through LinkedIn.
+- Include the website URL on my resume.
+- Use UTM parameters to distinguish traffic sources.
+- Evaluate the effectiveness of different professional networking channels.
+
+### Conversion Measurement
+
+Future improvements may include configuring and validating key events for resume downloads, contact interactions, and selected portfolio actions.
+
+## Data Limitations
+
+The current analysis is based on a newly implemented GA4 property and a limited realtime observation period.
+
+Historical traffic, engagement rates, audience retention, and acquisition channel performance are not yet available in the captured reports.
+
+The initial activity may include internal testing rather than external visitors.
+
+Therefore, the current results are used to validate tracking functionality rather than evaluate overall marketing effectiveness.
+
+## Conclusion
+
+Integrating Google Analytics 4 into my professional portfolio demonstrates how digital marketing measurement can support continuous website improvement.
+
+The initial tracking results confirm that website activity and multiple event types are being recorded.
+
+As additional data becomes available, I plan to evaluate audience acquisition, content performance, engagement, and professional conversion opportunities.
+
+This process connects my knowledge of marketing analytics with practical website development and digital performance measurement.
+
+## References
+
+- [Google Analytics](https://analytics.google.com/)
+- [Google Analytics Help](https://support.google.com/analytics/)
+- [Quarto Website Documentation](https://quarto.org/docs/websites/)
+- [Portfolio Website](https://qianzhucpp.github.io/sandy-zhu-portfolio/)

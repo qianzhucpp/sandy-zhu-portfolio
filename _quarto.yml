@@ -20,6 +20,10 @@ website:
         text: Marketing Analytics
       - href: resume.qmd
         text: Resume
+      - href: presentation.qmd
+        text: Research Presentation
+      - href: traffic-analytics.qmd
+        text: Website Traffic Analytics
       - text: Technical Projects
         menu:
           - href: dashboard.qmd

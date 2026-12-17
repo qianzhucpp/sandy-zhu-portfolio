@@ -42,207 +42,46 @@
     "text": "Project Collection\nExplore my academic projects in digital marketing, brand strategy, e-commerce, and marketing analytics."
   },
   {
-    "objectID": "marketing-analytics.html",
-    "href": "marketing-analytics.html",
-    "title": "Marketing Analytics Projects",
+    "objectID": "digital-marketing.html",
+    "href": "digital-marketing.html",
+    "title": "Digital Marketing Projects",
     "section": "",
-    "text": "My marketing analytics projects demonstrate how quantitative analysis, data visualization, and business intelligence can support strategic decision-making.\nAnalytical Tools: R, Tableau, Google Analytics 4, Looker Studio and Quarto."
+    "text": "This collection showcases my academic projects in brand strategy, digital marketing, e-commerce, and visual communication."
   },
   {
-    "objectID": "marketing-analytics.html#overview",
-    "href": "marketing-analytics.html#overview",
-    "title": "Marketing Analytics Projects",
+    "objectID": "digital-marketing.html#overview",
+    "href": "digital-marketing.html#overview",
+    "title": "Digital Marketing Projects",
     "section": "",
-    "text": "My marketing analytics projects demonstrate how quantitative analysis, data visualization, and business intelligence can support strategic decision-making.\nAnalytical Tools: R, Tableau, Google Analytics 4, Looker Studio and Quarto."
+    "text": "This collection showcases my academic projects in brand strategy, digital marketing, e-commerce, and visual communication."
   },
   {
-    "objectID": "marketing-analytics.html#used-car-price-analysis",
-    "href": "marketing-analytics.html#used-car-price-analysis",
-    "title": "Marketing Analytics Projects",
-    "section": "01. Used Car Price Analysis",
-    "text": "01. Used Car Price Analysis\n\nKey Predictors of Used Car Prices in the U.S. Automotive Market\nTools: R, RStudio, Quarto\nData Source: Kaggle Car Prices Dataset\n\n\nProject Overview\nDrawing on my professional experience in the automotive industry, this project examines how vehicle characteristics and market valuations are associated with used car selling prices.\n\n\nResearch Objectives\n\nExamine the relationship between vehicle characteristics and selling prices.\nEvaluate the relationship between Manheim Market Report (MMR) valuations and actual selling prices.\nIdentify key predictors of vehicle prices through multiple linear regression.\n\n\n\nAnalytical Methods\n\nData cleaning and preparation\nDescriptive statistics\nData visualization\nCorrelation analysis\nMultiple linear regression\n\n\n\nOriginal Research Presentation\n\n\n\nUsed Car Price Analysis\n\n\nDownload Full PowerPoint Presentation\n\n\nSelected Research Slides\n\n\n\nResearch Slide\n\n\n\n\n\nStatistical Analysis\n\n\n\n\n\nResearch Results\n\n\n\n\nBusiness Applications\nThe analysis aims to support automotive dealerships in making informed purchasing decisions, developing pricing strategies, and reducing inventory investment risks.\nThe reproducible analytical report, codebook, and Reveal.js presentation are currently being reconstructed from the original dataset."
+    "objectID": "digital-marketing.html#cpp-farm-store",
+    "href": "digital-marketing.html#cpp-farm-store",
+    "title": "Digital Marketing Projects",
+    "section": "01. CPP Farm Store",
+    "text": "01. CPP Farm Store\n\nOmnichannel Marketing Strategy\nProject Type: Team Project\nTools: Shopify, Google Merchant Center, Looker Studio, Canva\n\n\nProject Overview\nThis project focuses on developing an integrated omnichannel marketing strategy for the Cal Poly Pomona Farm Store, connecting online discovery with the physical shopping experience.\n\n\nKey Strategies\n\nCustomer journey mapping\nShopify e-commerce prototype\nIntegrated gift basket marketing campaign\nGoogle Merchant Center recommendations\nCustomer retention strategies\nMarketing performance measurement\n\n\n\nProject Presentation\n\n\n\nCPP Farm Store\n\n\n\n\n\nOmnichannel Marketing Project\n\n\n\n\n\nMarketing Strategy\n\n\n\n\n\nMarketing Performance\n\n\nDownload Full PowerPoint Presentation\n\n\nBusiness Recommendations\nThe proposed strategy aims to simplify online ordering, improve product visibility, and connect digital marketing activities with in-store pickup."
   },
   {
-    "objectID": "marketing-analytics.html#meridian-cloudops",
-    "href": "marketing-analytics.html#meridian-cloudops",
-    "title": "Marketing Analytics Projects",
-    "section": "02. Meridian CloudOps",
-    "text": "02. Meridian CloudOps\n\nB2B Pipeline Analytics Dashboard\nTools: Tableau, Business Intelligence, Data Visualization\n\n\nProject Overview\nThis project analyzes B2B sales pipeline performance across acquisition channels, product tiers, and customer segments.\n\n\nKey Performance Indicators\n\nPipeline volume and win rate\nAnnual Recurring Revenue (ARR)\nCustomer Acquisition Cost (CAC)\nSales cycle duration\nAccount health scores\nCustomer renewal probability\n\n\n\nKey Findings\n\n\n\nAcquisition Channel\nWin Rate\n\n\n\n\nPartner Referral\n38.7%\n\n\nPaid Digital\n11.6%\n\n\n\nPartner referrals demonstrated stronger conversion performance than paid digital in the analyzed dataset.\nThe findings highlight the importance of evaluating both pipeline volume and conversion efficiency when allocating marketing resources.\n\n\nInteractive Tableau Dashboard\nExplore Interactive Tableau Dashboard\n\n\nFull Analytics Report\n\n\nOpen Full Analytics Report"
+    "objectID": "digital-marketing.html#wellness-ranch",
+    "href": "digital-marketing.html#wellness-ranch",
+    "title": "Digital Marketing Projects",
+    "section": "02. Wellness Ranch",
+    "text": "02. Wellness Ranch\n\nIntegrated Digital Marketing Plan\nProject Type: Team Project\nFocus: Brand Strategy, Social Media and Nonprofit Marketing\n\n\nProject Overview\nThis project develops a comprehensive digital marketing plan for Wellness Ranch, a nonprofit equine-assisted therapy organization.\n\n\nKey Strategies\n\nSWOT and competitive analysis\nMarket segmentation and brand positioning\nEmail marketing automation\nInfluencer marketing strategy\nSocial media content planning\nWebsite and SEO recommendations\n\n\n\nProject Presentation\n\n\nView Full Presentation\n\n\nBusiness Recommendations\nThe proposed strategies aim to strengthen brand awareness, improve digital visibility, and increase community engagement among potential clients, volunteers, and donors."
   },
   {
-    "objectID": "marketing-analytics.html#cpp-farm-store",
-    "href": "marketing-analytics.html#cpp-farm-store",
-    "title": "Marketing Analytics Projects",
-    "section": "03. CPP Farm Store",
-    "text": "03. CPP Farm Store\n\nMarketing Performance Dashboard\nTools: Google Looker Studio\nProject Type: Team Project\n\n\nProject Overview\nThis project demonstrates how marketing dashboards can support performance measurement for an omnichannel retail business.\n\n\nKey Metrics\n\nWebsite traffic\nConversion rate\nRevenue\nProduct performance\nCustomer engagement\n\n\n\nProject Presentation\n\n\n\nCPP Farm Store Omnichannel Strategy\n\n\nDownload Full Project Presentation\n\n\n\n\n\n\nData Disclaimer\n\n\n\nThe dashboard uses simulated data for educational purposes. The results do not represent actual CPP Farm Store business performance."
+    "objectID": "digital-marketing.html#visual-merchandising",
+    "href": "digital-marketing.html#visual-merchandising",
+    "title": "Digital Marketing Projects",
+    "section": "03. Visual Merchandising",
+    "text": "03. Visual Merchandising\n\nThe Changing Face of Retail\nProject Type: Individual Project\nFocus: Visual Branding and Consumer Behavior\n\n\nProject Overview\nDrawing on my background in interior design, this project explores the relationship between visual merchandising, brand perception, and the retail customer experience.\n\n\nAreas of Analysis\n\nStore layout and customer flow\nColor psychology\nLighting and atmosphere\nProduct presentation\nVisual brand identity\nRetail customer experience\n\n\n\nProject Presentation\n\n\nView Full Presentation\n\n\nPractical Application\nThe project explores how visual merchandising principles can support the retail environment and customer experience."
   },
   {
-    "objectID": "marketing-analytics.html#website-traffic-analytics",
-    "href": "marketing-analytics.html#website-traffic-analytics",
-    "title": "Marketing Analytics Projects",
-    "section": "04. Website Traffic Analytics",
-    "text": "04. Website Traffic Analytics\n\nGoogle Analytics 4\nGoogle Analytics 4 has been successfully integrated into this portfolio website.\nThe analysis focuses on:\n\nActive users\nSessions\nPage views\nTraffic acquisition sources\nEngagement rate\nAverage engagement time\n\n\n\nData Collection Status\nInitial real-time website activity has been verified through Google Analytics 4.\nData collection is ongoing. Due to the limited observation period, initial findings will be interpreted as preliminary rather than representative of long-term website performance."
-  },
-  {
-    "objectID": "marketing-analytics.html#analytics-philosophy",
-    "href": "marketing-analytics.html#analytics-philosophy",
-    "title": "Marketing Analytics Projects",
-    "section": "Analytics Philosophy",
-    "text": "Analytics Philosophy\nMy approach to marketing analytics combines quantitative methods, visual storytelling, and business interpretation to transform data into actionable insights."
-  },
-  {
-    "objectID": "about.html",
-    "href": "about.html",
-    "title": "About",
-    "section": "",
-    "text": "About this site\n\n1 + 1\n\n[1] 2"
-  },
-  {
-    "objectID": "projects/farm-store.html",
-    "href": "projects/farm-store.html",
-    "title": "CPP Farm Store",
-    "section": "",
-    "text": "Omnichannel marketing strategy and customer journey optimization.\nExplore the project"
-  },
-  {
-    "objectID": "projects/visual-merchandising.html",
-    "href": "projects/visual-merchandising.html",
-    "title": "Visual Merchandising",
-    "section": "",
-    "text": "Exploring visual branding, color psychology and retail customer experience.\nExplore the project"
-  },
-  {
-    "objectID": "projects/tableau-dashboard.html",
-    "href": "projects/tableau-dashboard.html",
-    "title": "Meridian CloudOps",
-    "section": "",
-    "text": "B2B pipeline performance and interactive Tableau dashboard.\nExplore the project"
-  },
-  {
-    "objectID": "resume.html",
-    "href": "resume.html",
-    "title": "Resume",
-    "section": "",
-    "text": "Digital marketing graduate student with a multidisciplinary background in interior design, marketing management, influencer partnerships, and e-commerce.\nExperienced in developing social media strategies, managing livestream commerce operations, creating digital content, and coordinating influencer collaborations. Passionate about integrating creative marketing strategies with data-driven business insights."
-  },
-  {
-    "objectID": "resume.html#professional-profile",
-    "href": "resume.html#professional-profile",
-    "title": "Resume",
-    "section": "",
-    "text": "Digital marketing graduate student with a multidisciplinary background in interior design, marketing management, influencer partnerships, and e-commerce.\nExperienced in developing social media strategies, managing livestream commerce operations, creating digital content, and coordinating influencer collaborations. Passionate about integrating creative marketing strategies with data-driven business insights."
-  },
-  {
-    "objectID": "resume.html#education",
-    "href": "resume.html#education",
-    "title": "Resume",
-    "section": "Education",
-    "text": "Education\n\nCalifornia State Polytechnic University, Pomona\nMaster of Science in Digital Marketing\nIn Progress | California, United States\nAreas of study:\n\nMarketing Research\nMarketing Analytics\nConsumer Behavior\nDigital Marketing Strategy\nData Visualization\nE-commerce\n\n\n\nPratt Institute\nInterior Design\nSeptember 2017 – June 2021 | New York, United States"
-  },
-  {
-    "objectID": "resume.html#professional-experience",
-    "href": "resume.html#professional-experience",
-    "title": "Resume",
-    "section": "Professional Experience",
-    "text": "Professional Experience\n\nChongqing Chuangling Automobile Sales Co., Ltd.\nMarketing Manager / Livestreamer\nMarch 2023 – February 2025 | Chongqing, China\n\nEstablished livestream sales operations for used and commercial vehicles, including team formation, studio setup, and workflow development.\nDeveloped livestream scripts and promotional strategies tailored to target audiences.\nProduced short-form video content, including scriptwriting, storyboarding, filming, and editing.\nManaged multi-platform social media promotions to generate leads and increase audience engagement.\nDelivered professional vehicle presentations and supported automotive sales activities.\n\n\n\nSuzhou Jitao Technology Co., Ltd.\nBusiness Operations & Influencer Partnership Specialist\nSeptember 2022 – October 2023 | Suzhou, China\n\nManaged influencer partnerships across Taobao and Douyin.\nCoordinated collaborations between more than 30 content creators and manufacturers.\nSupported product selection, promotional campaigns, and e-commerce sales.\nAssisted management with business negotiations and cross-departmental communication.\nMonitored project progress and supported the implementation of business initiatives.\n\n\n\nChongqing Nanan Porsche Sales Center\nOperations Intern\nFebruary 2022 – July 2022 | Chongqing, China\n\nProduced short-form marketing videos, including scriptwriting, on-camera presentations, and video editing.\nSupported WeChat Official Account content development and social media operations.\nCreated automotive photography and promotional video content.\nAssisted with customer events and digital marketing materials."
-  },
-  {
-    "objectID": "resume.html#professional-skills",
-    "href": "resume.html#professional-skills",
-    "title": "Resume",
-    "section": "Professional Skills",
-    "text": "Professional Skills\n\nMarketing & Business\n\nBrand Strategy and Positioning\nSocial Media Marketing\nInfluencer Marketing\nLivestream Commerce\nE-commerce Operations\nConsumer Behavior Analysis\nContent Strategy\nCustomer Journey Mapping\n\n\n\nData Analytics & Technology\n\n\n\nTool\nApplication\n\n\n\n\nR / RStudio\nData cleaning, statistical analysis and visualization\n\n\nTableau\nInteractive dashboards and business intelligence\n\n\nGoogle Analytics 4\nWebsite traffic and engagement analysis\n\n\nLooker Studio\nMarketing performance dashboards\n\n\nShopify\nE-commerce website development\n\n\nQuarto\nReproducible reports and presentations\n\n\nGitHub\nWebsite publishing and version control\n\n\n\n\n\nCreative & Design\n\nVisual Merchandising\nVisual Branding\nPhotography and Video Production\nGraphic Communication\nInterior and Spatial Design\nPresentation Design"
-  },
-  {
-    "objectID": "resume.html#selected-academic-projects",
-    "href": "resume.html#selected-academic-projects",
-    "title": "Resume",
-    "section": "Selected Academic Projects",
-    "text": "Selected Academic Projects\n\nCPP Farm Store — Omnichannel Marketing Strategy\nWellness Ranch — Digital Marketing Plan\nVisual Merchandising — The Changing Face of Retail\nUsed Car Price Analysis with R\nMeridian CloudOps — B2B Pipeline Analytics Dashboard\nBeige Theory — Shopify E-commerce Store (Ongoing)\n\nExplore Digital Marketing Projects\nExplore Marketing Analytics Projects"
-  },
-  {
-    "objectID": "resume.html#career-interests",
-    "href": "resume.html#career-interests",
-    "title": "Resume",
-    "section": "Career Interests",
-    "text": "Career Interests\nI am interested in professional opportunities that combine marketing analytics, brand strategy, social media marketing, and creative problem-solving.\nMy goal is to leverage my interdisciplinary background to develop effective marketing strategies supported by consumer insights and quantitative analysis."
-  },
-  {
-    "objectID": "projects/wellness-ranch.html",
-    "href": "projects/wellness-ranch.html",
-    "title": "Wellness Ranch",
-    "section": "",
-    "text": "Integrated digital marketing and brand positioning strategy.\nExplore the project"
-  },
-  {
-    "objectID": "projects/beige-theory.html",
-    "href": "projects/beige-theory.html",
-    "title": "Beige Theory",
-    "section": "",
-    "text": "An ongoing Shopify e-commerce and digital branding project.\nExplore the project"
-  },
-  {
-    "objectID": "projects/used-car-prices.html",
-    "href": "projects/used-car-prices.html",
-    "title": "Used Car Price Analysis",
-    "section": "",
-    "text": "Exploring key predictors of vehicle selling prices using R.\nExplore the project"
-  },
-  {
-    "objectID": "index.html",
-    "href": "index.html",
-    "title": "Qian (Sandy) Zhu",
-    "section": "",
-    "text": "Hi, I’m Sandy Zhu, a graduate student pursuing a Master of Science in Digital Marketing at Cal Poly Pomona.\nWith a background in Interior Design from Pratt Institute and professional experience in marketing management, influencer partnerships, livestream commerce, and e-commerce, I bring together creative thinking, business experience, and data-driven insights.\nMy portfolio showcases selected academic and professional projects that demonstrate my ability to connect marketing strategy, visual communication, and quantitative analysis."
-  },
-  {
-    "objectID": "index.html#about-me",
-    "href": "index.html#about-me",
-    "title": "Qian (Sandy) Zhu",
-    "section": "",
-    "text": "Hi, I’m Sandy Zhu, a graduate student pursuing a Master of Science in Digital Marketing at Cal Poly Pomona.\nWith a background in Interior Design from Pratt Institute and professional experience in marketing management, influencer partnerships, livestream commerce, and e-commerce, I bring together creative thinking, business experience, and data-driven insights.\nMy portfolio showcases selected academic and professional projects that demonstrate my ability to connect marketing strategy, visual communication, and quantitative analysis."
-  },
-  {
-    "objectID": "index.html#career-aspirations",
-    "href": "index.html#career-aspirations",
-    "title": "Qian (Sandy) Zhu",
-    "section": "Career Aspirations",
-    "text": "Career Aspirations\nI am interested in pursuing career opportunities in marketing analytics, brand management, and social media marketing.\nMy goal is to help businesses understand consumer behavior, strengthen brand identity, and develop effective data-driven marketing strategies."
-  },
-  {
-    "objectID": "index.html#education",
-    "href": "index.html#education",
-    "title": "Qian (Sandy) Zhu",
-    "section": "Education",
-    "text": "Education\nCalifornia State Polytechnic University, Pomona\nMaster of Science in Digital Marketing — In Progress\nPratt Institute, New York\nInterior Design | 2017–2021"
-  },
-  {
-    "objectID": "index.html#professional-experience",
-    "href": "index.html#professional-experience",
-    "title": "Qian (Sandy) Zhu",
-    "section": "Professional Experience",
-    "text": "Professional Experience\n\nMarketing Manager & Livestreamer — Automotive Industry\nBusiness Operations & Influencer Partnership Specialist — Fashion E-commerce\nOperations Intern — Porsche Sales Center"
-  },
-  {
-    "objectID": "index.html#professional-skills",
-    "href": "index.html#professional-skills",
-    "title": "Qian (Sandy) Zhu",
-    "section": "Professional Skills",
-    "text": "Professional Skills\n\nDigital Marketing\n\nBrand Strategy and Positioning\nSocial Media Marketing\nInfluencer Partnerships\nContent Creation\nE-commerce and Shopify\nEmail Marketing\nVisual Merchandising\n\n\n\nMarketing Analytics\n\nR Programming\nData Wrangling\nStatistical Analysis\nTableau\nGoogle Analytics 4\nLooker Studio\nData Visualization\nMarketing Research"
-  },
-  {
-    "objectID": "index.html#featured-projects",
-    "href": "index.html#featured-projects",
-    "title": "Qian (Sandy) Zhu",
-    "section": "Featured Projects",
-    "text": "Featured Projects\n\nCPP Farm Store — Omnichannel Marketing Strategy\nWellness Ranch — Digital Marketing Plan\nVisual Merchandising — The Changing Face of Retail\nBeige Theory — Shopify E-commerce Store (Work in Progress)\nUsed Car Price Analysis with R\nMeridian CloudOps — B2B Pipeline Analytics Dashboard"
-  },
-  {
-    "objectID": "index.html#about-this-portfolio",
-    "href": "index.html#about-this-portfolio",
-    "title": "Qian (Sandy) Zhu",
-    "section": "About This Portfolio",
-    "text": "About This Portfolio\nThis website was developed using Quarto to showcase my professional background, marketing projects, analytical capabilities, and continuous learning in digital marketing."
+    "objectID": "digital-marketing.html#beige-theory",
+    "href": "digital-marketing.html#beige-theory",
+    "title": "Digital Marketing Projects",
+    "section": "04. Beige Theory",
+    "text": "04. Beige Theory\n\nShopify E-commerce Store\nProject Status: Work in Progress\nPlatform: Shopify\n\n\nProject Overview\nBeige Theory is a mock e-commerce store developed to explore the relationship between brand identity, digital merchandising, and online customer experience.\n\n\nProject Focus\n\nBrand identity development\nE-commerce website design\nProduct presentation\nDigital merchandising\nCustomer journey optimization\n\nThis project is currently under development and will continue to evolve as I expand my knowledge of e-commerce and digital marketing."
   },
   {
     "objectID": "css-styling.html",
@@ -322,45 +161,346 @@
     "text": "Key Takeaways\nThrough this exercise, I learned how custom styling can improve the professionalism, readability, and visual consistency of a Quarto website.\nThe CSS techniques demonstrated on this page are applied throughout my portfolio website, creating a consistent visual identity that reflects my professional background and career interests."
   },
   {
-    "objectID": "digital-marketing.html",
-    "href": "digital-marketing.html",
-    "title": "Digital Marketing Projects",
+    "objectID": "index.html",
+    "href": "index.html",
+    "title": "Qian (Sandy) Zhu",
     "section": "",
-    "text": "This collection showcases my academic projects in brand strategy, digital marketing, e-commerce, and visual communication."
+    "text": "Hi, I’m Sandy Zhu, a graduate student pursuing a Master of Science in Digital Marketing at Cal Poly Pomona.\nWith a background in Interior Design from Pratt Institute and professional experience in marketing management, influencer partnerships, livestream commerce, and e-commerce, I bring together creative thinking, business experience, and data-driven insights.\nMy portfolio showcases selected academic and professional projects that demonstrate my ability to connect marketing strategy, visual communication, and quantitative analysis."
   },
   {
-    "objectID": "digital-marketing.html#overview",
-    "href": "digital-marketing.html#overview",
-    "title": "Digital Marketing Projects",
+    "objectID": "index.html#about-me",
+    "href": "index.html#about-me",
+    "title": "Qian (Sandy) Zhu",
     "section": "",
-    "text": "This collection showcases my academic projects in brand strategy, digital marketing, e-commerce, and visual communication."
+    "text": "Hi, I’m Sandy Zhu, a graduate student pursuing a Master of Science in Digital Marketing at Cal Poly Pomona.\nWith a background in Interior Design from Pratt Institute and professional experience in marketing management, influencer partnerships, livestream commerce, and e-commerce, I bring together creative thinking, business experience, and data-driven insights.\nMy portfolio showcases selected academic and professional projects that demonstrate my ability to connect marketing strategy, visual communication, and quantitative analysis."
   },
   {
-    "objectID": "digital-marketing.html#cpp-farm-store",
-    "href": "digital-marketing.html#cpp-farm-store",
-    "title": "Digital Marketing Projects",
-    "section": "01. CPP Farm Store",
-    "text": "01. CPP Farm Store\n\nOmnichannel Marketing Strategy\nProject Type: Team Project\nTools: Shopify, Google Merchant Center, Looker Studio, Canva\n\n\nProject Overview\nThis project focuses on developing an integrated omnichannel marketing strategy for the Cal Poly Pomona Farm Store, connecting online discovery with the physical shopping experience.\n\n\nKey Strategies\n\nCustomer journey mapping\nShopify e-commerce prototype\nIntegrated gift basket marketing campaign\nGoogle Merchant Center recommendations\nCustomer retention strategies\nMarketing performance measurement\n\n\n\nProject Presentation\n\n\n\nCPP Farm Store\n\n\n\n\n\nOmnichannel Marketing Project\n\n\n\n\n\nMarketing Strategy\n\n\n\n\n\nMarketing Performance\n\n\nDownload Full PowerPoint Presentation\n\n\nBusiness Recommendations\nThe proposed strategy aims to simplify online ordering, improve product visibility, and connect digital marketing activities with in-store pickup."
+    "objectID": "index.html#career-aspirations",
+    "href": "index.html#career-aspirations",
+    "title": "Qian (Sandy) Zhu",
+    "section": "Career Aspirations",
+    "text": "Career Aspirations\nI am interested in pursuing career opportunities in marketing analytics, brand management, and social media marketing.\nMy goal is to help businesses understand consumer behavior, strengthen brand identity, and develop effective data-driven marketing strategies."
   },
   {
-    "objectID": "digital-marketing.html#wellness-ranch",
-    "href": "digital-marketing.html#wellness-ranch",
-    "title": "Digital Marketing Projects",
-    "section": "02. Wellness Ranch",
-    "text": "02. Wellness Ranch\n\nIntegrated Digital Marketing Plan\nProject Type: Team Project\nFocus: Brand Strategy, Social Media and Nonprofit Marketing\n\n\nProject Overview\nThis project develops a comprehensive digital marketing plan for Wellness Ranch, a nonprofit equine-assisted therapy organization.\n\n\nKey Strategies\n\nSWOT and competitive analysis\nMarket segmentation and brand positioning\nEmail marketing automation\nInfluencer marketing strategy\nSocial media content planning\nWebsite and SEO recommendations\n\n\n\nProject Presentation\n\n\nView Full Presentation\n\n\nBusiness Recommendations\nThe proposed strategies aim to strengthen brand awareness, improve digital visibility, and increase community engagement among potential clients, volunteers, and donors."
+    "objectID": "index.html#education",
+    "href": "index.html#education",
+    "title": "Qian (Sandy) Zhu",
+    "section": "Education",
+    "text": "Education\nCalifornia State Polytechnic University, Pomona\nMaster of Science in Digital Marketing — In Progress\nPratt Institute, New York\nInterior Design | 2017–2021"
   },
   {
-    "objectID": "digital-marketing.html#visual-merchandising",
-    "href": "digital-marketing.html#visual-merchandising",
-    "title": "Digital Marketing Projects",
-    "section": "03. Visual Merchandising",
-    "text": "03. Visual Merchandising\n\nThe Changing Face of Retail\nProject Type: Individual Project\nFocus: Visual Branding and Consumer Behavior\n\n\nProject Overview\nDrawing on my background in interior design, this project explores the relationship between visual merchandising, brand perception, and the retail customer experience.\n\n\nAreas of Analysis\n\nStore layout and customer flow\nColor psychology\nLighting and atmosphere\nProduct presentation\nVisual brand identity\nRetail customer experience\n\n\n\nProject Presentation\n\n\nView Full Presentation\n\n\nPractical Application\nThe project explores how visual merchandising principles can support the retail environment and customer experience."
+    "objectID": "index.html#professional-experience",
+    "href": "index.html#professional-experience",
+    "title": "Qian (Sandy) Zhu",
+    "section": "Professional Experience",
+    "text": "Professional Experience\n\nMarketing Manager & Livestreamer — Automotive Industry\nBusiness Operations & Influencer Partnership Specialist — Fashion E-commerce\nOperations Intern — Porsche Sales Center"
   },
   {
-    "objectID": "digital-marketing.html#beige-theory",
-    "href": "digital-marketing.html#beige-theory",
-    "title": "Digital Marketing Projects",
-    "section": "04. Beige Theory",
-    "text": "04. Beige Theory\n\nShopify E-commerce Store\nProject Status: Work in Progress\nPlatform: Shopify\n\n\nProject Overview\nBeige Theory is a mock e-commerce store developed to explore the relationship between brand identity, digital merchandising, and online customer experience.\n\n\nProject Focus\n\nBrand identity development\nE-commerce website design\nProduct presentation\nDigital merchandising\nCustomer journey optimization\n\nThis project is currently under development and will continue to evolve as I expand my knowledge of e-commerce and digital marketing."
+    "objectID": "index.html#professional-skills",
+    "href": "index.html#professional-skills",
+    "title": "Qian (Sandy) Zhu",
+    "section": "Professional Skills",
+    "text": "Professional Skills\n\nDigital Marketing\n\nBrand Strategy and Positioning\nSocial Media Marketing\nInfluencer Partnerships\nContent Creation\nE-commerce and Shopify\nEmail Marketing\nVisual Merchandising\n\n\n\nMarketing Analytics\n\nR Programming\nData Wrangling\nStatistical Analysis\nTableau\nGoogle Analytics 4\nLooker Studio\nData Visualization\nMarketing Research"
+  },
+  {
+    "objectID": "index.html#featured-projects",
+    "href": "index.html#featured-projects",
+    "title": "Qian (Sandy) Zhu",
+    "section": "Featured Projects",
+    "text": "Featured Projects\n\nCPP Farm Store — Omnichannel Marketing Strategy\nWellness Ranch — Digital Marketing Plan\nVisual Merchandising — The Changing Face of Retail\nBeige Theory — Shopify E-commerce Store (Work in Progress)\nUsed Car Price Analysis with R\nMeridian CloudOps — B2B Pipeline Analytics Dashboard"
+  },
+  {
+    "objectID": "index.html#about-this-portfolio",
+    "href": "index.html#about-this-portfolio",
+    "title": "Qian (Sandy) Zhu",
+    "section": "About This Portfolio",
+    "text": "About This Portfolio\nThis website was developed using Quarto to showcase my professional background, marketing projects, analytical capabilities, and continuous learning in digital marketing."
+  },
+  {
+    "objectID": "projects/used-car-prices.html",
+    "href": "projects/used-car-prices.html",
+    "title": "Used Car Price Analysis",
+    "section": "",
+    "text": "Exploring key predictors of vehicle selling prices using R.\nExplore the project"
+  },
+  {
+    "objectID": "projects/beige-theory.html",
+    "href": "projects/beige-theory.html",
+    "title": "Beige Theory",
+    "section": "",
+    "text": "An ongoing Shopify e-commerce and digital branding project.\nExplore the project"
+  },
+  {
+    "objectID": "projects/wellness-ranch.html",
+    "href": "projects/wellness-ranch.html",
+    "title": "Wellness Ranch",
+    "section": "",
+    "text": "Integrated digital marketing and brand positioning strategy.\nExplore the project"
+  },
+  {
+    "objectID": "resume.html",
+    "href": "resume.html",
+    "title": "Resume",
+    "section": "",
+    "text": "Digital marketing graduate student with a multidisciplinary background in interior design, marketing management, influencer partnerships, and e-commerce.\nExperienced in developing social media strategies, managing livestream commerce operations, creating digital content, and coordinating influencer collaborations. Passionate about integrating creative marketing strategies with data-driven business insights."
+  },
+  {
+    "objectID": "resume.html#professional-profile",
+    "href": "resume.html#professional-profile",
+    "title": "Resume",
+    "section": "",
+    "text": "Digital marketing graduate student with a multidisciplinary background in interior design, marketing management, influencer partnerships, and e-commerce.\nExperienced in developing social media strategies, managing livestream commerce operations, creating digital content, and coordinating influencer collaborations. Passionate about integrating creative marketing strategies with data-driven business insights."
+  },
+  {
+    "objectID": "resume.html#education",
+    "href": "resume.html#education",
+    "title": "Resume",
+    "section": "Education",
+    "text": "Education\n\nCalifornia State Polytechnic University, Pomona\nMaster of Science in Digital Marketing\nIn Progress | California, United States\nAreas of study:\n\nMarketing Research\nMarketing Analytics\nConsumer Behavior\nDigital Marketing Strategy\nData Visualization\nE-commerce\n\n\n\nPratt Institute\nInterior Design\nSeptember 2017 – June 2021 | New York, United States"
+  },
+  {
+    "objectID": "resume.html#professional-experience",
+    "href": "resume.html#professional-experience",
+    "title": "Resume",
+    "section": "Professional Experience",
+    "text": "Professional Experience\n\nChongqing Chuangling Automobile Sales Co., Ltd.\nMarketing Manager / Livestreamer\nMarch 2023 – February 2025 | Chongqing, China\n\nEstablished livestream sales operations for used and commercial vehicles, including team formation, studio setup, and workflow development.\nDeveloped livestream scripts and promotional strategies tailored to target audiences.\nProduced short-form video content, including scriptwriting, storyboarding, filming, and editing.\nManaged multi-platform social media promotions to generate leads and increase audience engagement.\nDelivered professional vehicle presentations and supported automotive sales activities.\n\n\n\nSuzhou Jitao Technology Co., Ltd.\nBusiness Operations & Influencer Partnership Specialist\nSeptember 2022 – October 2023 | Suzhou, China\n\nManaged influencer partnerships across Taobao and Douyin.\nCoordinated collaborations between more than 30 content creators and manufacturers.\nSupported product selection, promotional campaigns, and e-commerce sales.\nAssisted management with business negotiations and cross-departmental communication.\nMonitored project progress and supported the implementation of business initiatives.\n\n\n\nChongqing Nanan Porsche Sales Center\nOperations Intern\nFebruary 2022 – July 2022 | Chongqing, China\n\nProduced short-form marketing videos, including scriptwriting, on-camera presentations, and video editing.\nSupported WeChat Official Account content development and social media operations.\nCreated automotive photography and promotional video content.\nAssisted with customer events and digital marketing materials."
+  },
+  {
+    "objectID": "resume.html#professional-skills",
+    "href": "resume.html#professional-skills",
+    "title": "Resume",
+    "section": "Professional Skills",
+    "text": "Professional Skills\n\nMarketing & Business\n\nBrand Strategy and Positioning\nSocial Media Marketing\nInfluencer Marketing\nLivestream Commerce\nE-commerce Operations\nConsumer Behavior Analysis\nContent Strategy\nCustomer Journey Mapping\n\n\n\nData Analytics & Technology\n\n\n\nTool\nApplication\n\n\n\n\nR / RStudio\nData cleaning, statistical analysis and visualization\n\n\nTableau\nInteractive dashboards and business intelligence\n\n\nGoogle Analytics 4\nWebsite traffic and engagement analysis\n\n\nLooker Studio\nMarketing performance dashboards\n\n\nShopify\nE-commerce website development\n\n\nQuarto\nReproducible reports and presentations\n\n\nGitHub\nWebsite publishing and version control\n\n\n\n\n\nCreative & Design\n\nVisual Merchandising\nVisual Branding\nPhotography and Video Production\nGraphic Communication\nInterior and Spatial Design\nPresentation Design"
+  },
+  {
+    "objectID": "resume.html#selected-academic-projects",
+    "href": "resume.html#selected-academic-projects",
+    "title": "Resume",
+    "section": "Selected Academic Projects",
+    "text": "Selected Academic Projects\n\nCPP Farm Store — Omnichannel Marketing Strategy\nWellness Ranch — Digital Marketing Plan\nVisual Merchandising — The Changing Face of Retail\nUsed Car Price Analysis with R\nMeridian CloudOps — B2B Pipeline Analytics Dashboard\nBeige Theory — Shopify E-commerce Store (Ongoing)\n\nExplore Digital Marketing Projects\nExplore Marketing Analytics Projects"
+  },
+  {
+    "objectID": "resume.html#career-interests",
+    "href": "resume.html#career-interests",
+    "title": "Resume",
+    "section": "Career Interests",
+    "text": "Career Interests\nI am interested in professional opportunities that combine marketing analytics, brand strategy, social media marketing, and creative problem-solving.\nMy goal is to leverage my interdisciplinary background to develop effective marketing strategies supported by consumer insights and quantitative analysis."
+  },
+  {
+    "objectID": "presentation.html#understanding-the-business-challenge",
+    "href": "presentation.html#understanding-the-business-challenge",
+    "title": "Turning Data into Strategy",
+    "section": "Understanding the Business Challenge",
+    "text": "Understanding the Business Challenge\n\n01 / BUSINESS CONTEXT\n\nEmployees Federal Credit Union (EFCU)\n\n\nResearch Objectives\n\nUnderstand member satisfaction.\nEvaluate employee proficiency.\nAssess operational effectiveness.\nIdentify opportunities for service improvement.\n\n\n\nThe Business Question\nHow can EFCU improve member experiences through evidence-based marketing and operational decisions?"
+  },
+  {
+    "objectID": "presentation.html#from-data-to-business-insights",
+    "href": "presentation.html#from-data-to-business-insights",
+    "title": "Turning Data into Strategy",
+    "section": "From Data to Business Insights",
+    "text": "From Data to Business Insights\n\n02 / RESEARCH METHODOLOGY\n\n\n\n128\nSurvey Respondents\n\n\n52\nVariables in Cleaned Dataset\n\n\nR\nStatistical Computing\n\n\nAnalytical Framework\n\n\n\n\n\nflowchart LR\n    A[Data Preparation] --&gt; B[Descriptive Analysis]\n    B --&gt; C[Hypothesis Testing]\n    C --&gt; D[Regression and CFA]\n    D --&gt; E[Business Insights]\n\n\n\n\n\n\n\nTools: R, RStudio, Quarto, tidyverse, ggplot2, psych and lavaan."
+  },
+  {
+    "objectID": "presentation.html#members-report-favorable-experiences",
+    "href": "presentation.html#members-report-favorable-experiences",
+    "title": "Turning Data into Strategy",
+    "section": "Members Report Favorable Experiences",
+    "text": "Members Report Favorable Experiences\n\n03 / MEMBER SATISFACTION\n\n\n\n4.07 / 5\nOverall Member Rating\n\n\n4.21 / 5\nEmployee Proficiency\n\n\n97.7%\nStatement Understandability"
+  },
+  {
+    "objectID": "presentation.html#awareness-does-not-always-lead-to-usage",
+    "href": "presentation.html#awareness-does-not-always-lead-to-usage",
+    "title": "Turning Data into Strategy",
+    "section": "Awareness Does Not Always Lead to Usage",
+    "text": "Awareness Does Not Always Lead to Usage\n\n04 / FINANCIAL SERVICE ADOPTION\n\n\n\n\n\n\n\n\n\n\n\n\n\nMarketing Opportunity\nHigh awareness does not necessarily translate into product adoption.\nEFCU should investigate barriers to usage and develop targeted educational campaigns."
+  },
+  {
+    "objectID": "presentation.html#what-is-associated-with-member-satisfaction",
+    "href": "presentation.html#what-is-associated-with-member-satisfaction",
+    "title": "Turning Data into Strategy",
+    "section": "What Is Associated with Member Satisfaction?",
+    "text": "What Is Associated with Member Satisfaction?\n\n05 / MULTIPLE REGRESSION\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n30.06%\nExplained Variance\n\n\n121\nComplete Observations\n\nLoan processing speed has the strongest estimated positive association with overall ratings.\n\n\nConventional OLS inference; residual normality is not fully satisfied. Associations do not establish causation."
+  },
+  {
+    "objectID": "presentation.html#measurement-quality-matters",
+    "href": "presentation.html#measurement-quality-matters",
+    "title": "Turning Data into Strategy",
+    "section": "Measurement Quality Matters",
+    "text": "Measurement Quality Matters\n\n06 / CONFIRMATORY FACTOR ANALYSIS\n\n\n\nEmployee Proficiency\n\n\nCronbach’s Alpha: .853\nComposite Reliability: .916\nAVE: .734\n\nFavorable preliminary evidence of reliability and convergent validity.\n\n\nOperational Effectiveness\n\n\nCronbach’s Alpha: .423\nComposite Reliability: .693\nAVE: .286\n\nThe proposed construct requires further measurement development.\n\n\nKey Learning\nSuccessful model convergence does not guarantee measurement validity.\n\nOverall CFA model fit was poor: CFI = .806; RMSEA = .184; N = 106."
+  },
+  {
+    "objectID": "presentation.html#from-insights-to-action",
+    "href": "presentation.html#from-insights-to-action",
+    "title": "Turning Data into Strategy",
+    "section": "From Insights to Action",
+    "text": "From Insights to Action\n\n07 / STRATEGIC RECOMMENDATIONS\n\n\n01 - Improve Loan Processing Efficiency\nReview operational bottlenecks and communicate application progress.\n\n\n02 - Address Members’ Financial Needs\nIdentify unmet needs and evaluate existing financial products.\n\n\n03 - Strengthen Member Trust\nCommunicate financial information protection and privacy practices.\n\n\n04 - Encourage Product Adoption\nInvestigate awareness-to-usage gaps through targeted research."
+  },
+  {
+    "objectID": "presentation.html#connecting-creativity-data-and-strategy",
+    "href": "presentation.html#connecting-creativity-data-and-strategy",
+    "title": "Turning Data into Strategy",
+    "section": "Connecting Creativity, Data and Strategy",
+    "text": "Connecting Creativity, Data and Strategy\n\n08 / PROFESSIONAL PORTFOLIO\n\nSkills Demonstrated\n\n\n\nMarketing Research\nStatistical Analysis\nData Visualization\nR Programming\n\n\n\nBusiness Interpretation\nQuarto Publishing\nCustom SCSS Styling\nStrategic Communication\n\n\n\nExplore the Interactive Dashboard\nView My Professional Portfolio\nCase 31 Research Repository\n\n\nSource: Case 31, Employees Federal Credit Union. Academic marketing research project using aggregate survey statistics."
+  },
+  {
+    "objectID": "projects/tableau-dashboard.html",
+    "href": "projects/tableau-dashboard.html",
+    "title": "Meridian CloudOps",
+    "section": "",
+    "text": "B2B pipeline performance and interactive Tableau dashboard.\nExplore the project"
+  },
+  {
+    "objectID": "projects/visual-merchandising.html",
+    "href": "projects/visual-merchandising.html",
+    "title": "Visual Merchandising",
+    "section": "",
+    "text": "Exploring visual branding, color psychology and retail customer experience.\nExplore the project"
+  },
+  {
+    "objectID": "projects/farm-store.html",
+    "href": "projects/farm-store.html",
+    "title": "CPP Farm Store",
+    "section": "",
+    "text": "Omnichannel marketing strategy and customer journey optimization.\nExplore the project"
+  },
+  {
+    "objectID": "about.html",
+    "href": "about.html",
+    "title": "About",
+    "section": "",
+    "text": "About this site\n\n1 + 1\n\n[1] 2"
+  },
+  {
+    "objectID": "marketing-analytics.html",
+    "href": "marketing-analytics.html",
+    "title": "Marketing Analytics Projects",
+    "section": "",
+    "text": "My marketing analytics projects demonstrate how quantitative analysis, data visualization, and business intelligence can support strategic decision-making.\nAnalytical Tools: R, Tableau, Google Analytics 4, Looker Studio and Quarto."
+  },
+  {
+    "objectID": "marketing-analytics.html#overview",
+    "href": "marketing-analytics.html#overview",
+    "title": "Marketing Analytics Projects",
+    "section": "",
+    "text": "My marketing analytics projects demonstrate how quantitative analysis, data visualization, and business intelligence can support strategic decision-making.\nAnalytical Tools: R, Tableau, Google Analytics 4, Looker Studio and Quarto."
+  },
+  {
+    "objectID": "marketing-analytics.html#used-car-price-analysis",
+    "href": "marketing-analytics.html#used-car-price-analysis",
+    "title": "Marketing Analytics Projects",
+    "section": "01. Used Car Price Analysis",
+    "text": "01. Used Car Price Analysis\n\nKey Predictors of Used Car Prices in the U.S. Automotive Market\nTools: R, RStudio, Quarto\nData Source: Kaggle Car Prices Dataset\n\n\nProject Overview\nDrawing on my professional experience in the automotive industry, this project examines how vehicle characteristics and market valuations are associated with used car selling prices.\n\n\nResearch Objectives\n\nExamine the relationship between vehicle characteristics and selling prices.\nEvaluate the relationship between Manheim Market Report (MMR) valuations and actual selling prices.\nIdentify key predictors of vehicle prices through multiple linear regression.\n\n\n\nAnalytical Methods\n\nData cleaning and preparation\nDescriptive statistics\nData visualization\nCorrelation analysis\nMultiple linear regression\n\n\n\nOriginal Research Presentation\n\n\n\nUsed Car Price Analysis\n\n\nDownload Full PowerPoint Presentation\n\n\nSelected Research Slides\n\n\n\nResearch Slide\n\n\n\n\n\nStatistical Analysis\n\n\n\n\n\nResearch Results\n\n\n\n\nBusiness Applications\nThe analysis aims to support automotive dealerships in making informed purchasing decisions, developing pricing strategies, and reducing inventory investment risks.\nThe reproducible analytical report, codebook, and Reveal.js presentation are currently being reconstructed from the original dataset."
+  },
+  {
+    "objectID": "marketing-analytics.html#meridian-cloudops",
+    "href": "marketing-analytics.html#meridian-cloudops",
+    "title": "Marketing Analytics Projects",
+    "section": "02. Meridian CloudOps",
+    "text": "02. Meridian CloudOps\n\nB2B Pipeline Analytics Dashboard\nTools: Tableau, Business Intelligence, Data Visualization\n\n\nProject Overview\nThis project analyzes B2B sales pipeline performance across acquisition channels, product tiers, and customer segments.\n\n\nKey Performance Indicators\n\nPipeline volume and win rate\nAnnual Recurring Revenue (ARR)\nCustomer Acquisition Cost (CAC)\nSales cycle duration\nAccount health scores\nCustomer renewal probability\n\n\n\nKey Findings\n\n\n\nAcquisition Channel\nWin Rate\n\n\n\n\nPartner Referral\n38.7%\n\n\nPaid Digital\n11.6%\n\n\n\nPartner referrals demonstrated stronger conversion performance than paid digital in the analyzed dataset.\nThe findings highlight the importance of evaluating both pipeline volume and conversion efficiency when allocating marketing resources.\n\n\nInteractive Tableau Dashboard\nExplore Interactive Tableau Dashboard\n\n\nFull Analytics Report\n\n\nOpen Full Analytics Report"
+  },
+  {
+    "objectID": "marketing-analytics.html#cpp-farm-store",
+    "href": "marketing-analytics.html#cpp-farm-store",
+    "title": "Marketing Analytics Projects",
+    "section": "03. CPP Farm Store",
+    "text": "03. CPP Farm Store\n\nMarketing Performance Dashboard\nTools: Google Looker Studio\nProject Type: Team Project\n\n\nProject Overview\nThis project demonstrates how marketing dashboards can support performance measurement for an omnichannel retail business.\n\n\nKey Metrics\n\nWebsite traffic\nConversion rate\nRevenue\nProduct performance\nCustomer engagement\n\n\n\nProject Presentation\n\n\n\nCPP Farm Store Omnichannel Strategy\n\n\nDownload Full Project Presentation\n\n\n\n\n\n\nData Disclaimer\n\n\n\nThe dashboard uses simulated data for educational purposes. The results do not represent actual CPP Farm Store business performance."
+  },
+  {
+    "objectID": "marketing-analytics.html#website-traffic-analytics",
+    "href": "marketing-analytics.html#website-traffic-analytics",
+    "title": "Marketing Analytics Projects",
+    "section": "04. Website Traffic Analytics",
+    "text": "04. Website Traffic Analytics\n\nGoogle Analytics 4\nGoogle Analytics 4 has been successfully integrated into this portfolio website.\nThe analysis focuses on:\n\nActive users\nSessions\nPage views\nTraffic acquisition sources\nEngagement rate\nAverage engagement time\n\n\n\nData Collection Status\nInitial real-time website activity has been verified through Google Analytics 4.\nData collection is ongoing. Due to the limited observation period, initial findings will be interpreted as preliminary rather than representative of long-term website performance."
+  },
+  {
+    "objectID": "marketing-analytics.html#analytics-philosophy",
+    "href": "marketing-analytics.html#analytics-philosophy",
+    "title": "Marketing Analytics Projects",
+    "section": "Analytics Philosophy",
+    "text": "Analytics Philosophy\nMy approach to marketing analytics combines quantitative methods, visual storytelling, and business interpretation to transform data into actionable insights."
+  },
+  {
+    "objectID": "traffic-analytics.html",
+    "href": "traffic-analytics.html",
+    "title": "Website Traffic Analytics",
+    "section": "",
+    "text": "Understanding audience behavior is an important part of developing an effective professional portfolio.\nI implemented Google Analytics 4 (GA4) to monitor website traffic, evaluate content performance, understand visitor engagement, and identify opportunities for continuous improvement.\n\n\n\n\n\n\nData Collection Status\n\n\n\nGA4 tracking was implemented on December 16, 2026.\nThe following results represent initial realtime tracking validation rather than long-term website performance. The recorded activity may include my own website testing sessions."
+  },
+  {
+    "objectID": "traffic-analytics.html#analytics-overview",
+    "href": "traffic-analytics.html#analytics-overview",
+    "title": "Website Traffic Analytics",
+    "section": "",
+    "text": "Understanding audience behavior is an important part of developing an effective professional portfolio.\nI implemented Google Analytics 4 (GA4) to monitor website traffic, evaluate content performance, understand visitor engagement, and identify opportunities for continuous improvement.\n\n\n\n\n\n\nData Collection Status\n\n\n\nGA4 tracking was implemented on December 16, 2026.\nThe following results represent initial realtime tracking validation rather than long-term website performance. The recorded activity may include my own website testing sessions."
+  },
+  {
+    "objectID": "traffic-analytics.html#key-performance-indicators",
+    "href": "traffic-analytics.html#key-performance-indicators",
+    "title": "Website Traffic Analytics",
+    "section": "Key Performance Indicators",
+    "text": "Key Performance Indicators\n\n\n\n3\nActive Users\nLast 30 Minutes\n\n\n\n3\nPage Views\nRealtime Snapshot\n\n\n\n9\nRecorded Events\nRealtime Snapshot\n\n\n\nThe user and event metrics were captured in separate realtime screenshots and may reflect slightly different observation windows."
+  },
+  {
+    "objectID": "traffic-analytics.html#google-analytics-4-implementation",
+    "href": "traffic-analytics.html#google-analytics-4-implementation",
+    "title": "Website Traffic Analytics",
+    "section": "Google Analytics 4 Implementation",
+    "text": "Google Analytics 4 Implementation\n\nTracking Configuration\nGoogle Analytics is integrated into my Quarto website through the _quarto.yml configuration file.\nwebsite:\n  title: \"Sandy Zhu | Portfolio\"\n  site-url: \"https://qianzhucpp.github.io/sandy-zhu-portfolio/\"\n  google-analytics: \"G-RVSRJ741E8\"\nThis configuration enables GA4 tracking on supported website pages.\n\n\nMeasurement Process\n\n\n\n\n\nflowchart LR\n    A[Portfolio Website] --&gt; B[GA4 Tracking]\n    B --&gt; C[Event Collection]\n    C --&gt; D[Analytics Reports]\n    D --&gt; E[Website Optimization]"
+  },
+  {
+    "objectID": "traffic-analytics.html#realtime-website-performance",
+    "href": "traffic-analytics.html#realtime-website-performance",
+    "title": "Website Traffic Analytics",
+    "section": "Realtime Website Performance",
+    "text": "Realtime Website Performance\n\n\n\nGA4 realtime overview captured on December 16, 2026.\n\n\n\nInitial Findings\n\nThree active users were recorded within the previous 30 minutes.\nOne active user was recorded within the previous five minutes.\nGA4 successfully received website activity.\nTraffic acquisition information was not yet available.\n\nThese findings provide preliminary evidence that the tracking implementation is functioning.\nHowever, the limited observation period does not support conclusions about long-term traffic trends or external audience size."
+  },
+  {
+    "objectID": "traffic-analytics.html#website-engagement-and-event-tracking",
+    "href": "traffic-analytics.html#website-engagement-and-event-tracking",
+    "title": "Website Traffic Analytics",
+    "section": "Website Engagement and Event Tracking",
+    "text": "Website Engagement and Event Tracking\n\n\n\nGA4 realtime page views and event counts.\n\n\n\nEvent Distribution\n\n\n\n\n\n\n\n\n\n\n\nUnderstanding GA4 Events\n\n\n\nEvent\nCount\nInterpretation\n\n\n\n\npage_view\n3\nWebsite page views\n\n\nscroll\n2\nScroll tracking events\n\n\nsession_start\n2\nSession initiation events\n\n\nfirst_visit\n1\nFirst-visit event\n\n\nuser_engagement\n1\nRecorded user engagement event\n\n\nTotal\n9\nTotal recorded events\n\n\n\nThe presence of different event types demonstrates that GA4 is collecting multiple forms of website interaction.\nThese event counts should not be interpreted as unique visitor counts or conversion rates."
+  },
+  {
+    "objectID": "traffic-analytics.html#content-performance",
+    "href": "traffic-analytics.html#content-performance",
+    "title": "Website Traffic Analytics",
+    "section": "Content Performance",
+    "text": "Content Performance\n\n\n\n\n\n\n\n\n\nThe initial report records two views of the home page and one view of the research presentation.\nThis confirms that activity has been recorded for both pages.\nAdditional observations are required before determining which portfolio content attracts the most interest."
+  },
+  {
+    "objectID": "traffic-analytics.html#kpi-measurement-framework",
+    "href": "traffic-analytics.html#kpi-measurement-framework",
+    "title": "Website Traffic Analytics",
+    "section": "KPI Measurement Framework",
+    "text": "KPI Measurement Framework\nMy long-term analytics strategy focuses on four dimensions of digital performance.\n\n\n\n\n\n\n\n\nPortfolio Performance Measurement Plan\n\n\nDimension\nKPI\nBusiness Objective\n\n\n\n\nAcquisition\nTraffic source and medium\nUnderstand how visitors discover the portfolio\n\n\nAudience\nActive users and new users\nEvaluate audience reach\n\n\nEngagement\nEngagement rate and average engagement time\nMeasure content engagement\n\n\nContent Performance\nPage views and project interactions\nIdentify high-interest portfolio projects\n\n\nConversion\nResume downloads and contact clicks\nEvaluate professional interest\n\n\nRetention\nReturning users\nMonitor continued audience interest\n\n\n\n\n\n\n\nResume downloads and contact clicks are proposed future conversion measures. They have not yet been validated as configured key events."
+  },
+  {
+    "objectID": "traffic-analytics.html#website-optimization-strategy",
+    "href": "traffic-analytics.html#website-optimization-strategy",
+    "title": "Website Traffic Analytics",
+    "section": "Website Optimization Strategy",
+    "text": "Website Optimization Strategy\n\nSearch Engine Optimization\n\nUse descriptive page titles and metadata.\nMaintain a clear website navigation structure.\nInclude relevant marketing and analytics keywords.\nProvide descriptive alternative text for images.\nImprove mobile usability and page loading performance.\n\n\n\nContent Optimization\n\nMonitor which projects receive the most page views.\nEvaluate engagement with marketing and analytics content.\nImprove project descriptions and visual presentation.\nHighlight projects relevant to prospective employers.\n\n\n\nAudience Acquisition\n\nShare the portfolio through LinkedIn.\nInclude the website URL on my resume.\nUse UTM parameters to distinguish traffic sources.\nEvaluate the effectiveness of different professional networking channels.\n\n\n\nConversion Measurement\nFuture improvements may include configuring and validating key events for resume downloads, contact interactions, and selected portfolio actions."
+  },
+  {
+    "objectID": "traffic-analytics.html#data-limitations",
+    "href": "traffic-analytics.html#data-limitations",
+    "title": "Website Traffic Analytics",
+    "section": "Data Limitations",
+    "text": "Data Limitations\nThe current analysis is based on a newly implemented GA4 property and a limited realtime observation period.\nHistorical traffic, engagement rates, audience retention, and acquisition channel performance are not yet available in the captured reports.\nThe initial activity may include internal testing rather than external visitors.\nTherefore, the current results are used to validate tracking functionality rather than evaluate overall marketing effectiveness."
+  },
+  {
+    "objectID": "traffic-analytics.html#conclusion",
+    "href": "traffic-analytics.html#conclusion",
+    "title": "Website Traffic Analytics",
+    "section": "Conclusion",
+    "text": "Conclusion\nIntegrating Google Analytics 4 into my professional portfolio demonstrates how digital marketing measurement can support continuous website improvement.\nThe initial tracking results confirm that website activity and multiple event types are being recorded.\nAs additional data becomes available, I plan to evaluate audience acquisition, content performance, engagement, and professional conversion opportunities.\nThis process connects my knowledge of marketing analytics with practical website development and digital performance measurement."
+  },
+  {
+    "objectID": "traffic-analytics.html#references",
+    "href": "traffic-analytics.html#references",
+    "title": "Website Traffic Analytics",
+    "section": "References",
+    "text": "References\n\nGoogle Analytics\nGoogle Analytics Help\nQuarto Website Documentation\nPortfolio Website"
   }
 ]
