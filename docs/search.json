@@ -2,16 +2,93 @@
   {
     "objectID": "listings.html",
     "href": "listings.html",
-    "title": "Quarto Listings",
+    "title": "Project Gallery",
     "section": "",
-    "text": "Content coming soon."
+    "text": "Quarto Listings provide an automated way to organize and display website content using document metadata.\nInstead of manually creating links for every project, Quarto can generate a collection of project cards based on the information contained in individual Qmd files."
+  },
+  {
+    "objectID": "listings.html#about-quarto-listings",
+    "href": "listings.html#about-quarto-listings",
+    "title": "Project Gallery",
+    "section": "",
+    "text": "Quarto Listings provide an automated way to organize and display website content using document metadata.\nInstead of manually creating links for every project, Quarto can generate a collection of project cards based on the information contained in individual Qmd files."
+  },
+  {
+    "objectID": "listings.html#applications-in-my-portfolio",
+    "href": "listings.html#applications-in-my-portfolio",
+    "title": "Project Gallery",
+    "section": "Applications in My Portfolio",
+    "text": "Applications in My Portfolio\nI use Quarto Listings to organize my digital marketing and marketing analytics projects.\nVisitors can browse projects, filter by category, and explore topics based on their professional interests.\nThis approach improves website navigation and makes the portfolio easier to maintain as new projects are added."
+  },
+  {
+    "objectID": "listings.html#how-listings-work",
+    "href": "listings.html#how-listings-work",
+    "title": "Project Gallery",
+    "section": "How Listings Work",
+    "text": "How Listings Work\nEach project document contains YAML metadata, including a title, description, and categories.\nFor example:\ntitle: \"Used Car Price Analysis\"\ndescription: \"Exploring vehicle selling prices using R.\"\ncategories: [Marketing Analytics, R]\nThe listing page automatically retrieves this information from the project directory."
+  },
+  {
+    "objectID": "listings.html#benefits-of-quarto-listings",
+    "href": "listings.html#benefits-of-quarto-listings",
+    "title": "Project Gallery",
+    "section": "Benefits of Quarto Listings",
+    "text": "Benefits of Quarto Listings\n\nAutomated content organization\nConsistent project presentation\nCategory-based filtering\nSearch and sorting capabilities\nSimplified website maintenance\nImproved user experience"
+  },
+  {
+    "objectID": "listings.html#project-collection",
+    "href": "listings.html#project-collection",
+    "title": "Project Gallery",
+    "section": "Project Collection",
+    "text": "Project Collection\nExplore my academic projects in digital marketing, brand strategy, e-commerce, and marketing analytics."
   },
   {
     "objectID": "marketing-analytics.html",
     "href": "marketing-analytics.html",
     "title": "Marketing Analytics Projects",
     "section": "",
-    "text": "Content coming soon."
+    "text": "My marketing analytics projects demonstrate how quantitative analysis, data visualization, and business intelligence can support strategic decision-making.\nAnalytical Tools: R, Tableau, Google Analytics 4, Looker Studio and Quarto."
+  },
+  {
+    "objectID": "marketing-analytics.html#overview",
+    "href": "marketing-analytics.html#overview",
+    "title": "Marketing Analytics Projects",
+    "section": "",
+    "text": "My marketing analytics projects demonstrate how quantitative analysis, data visualization, and business intelligence can support strategic decision-making.\nAnalytical Tools: R, Tableau, Google Analytics 4, Looker Studio and Quarto."
+  },
+  {
+    "objectID": "marketing-analytics.html#used-car-price-analysis",
+    "href": "marketing-analytics.html#used-car-price-analysis",
+    "title": "Marketing Analytics Projects",
+    "section": "01. Used Car Price Analysis",
+    "text": "01. Used Car Price Analysis\n\nKey Predictors of Used Car Prices in the U.S. Automotive Market\nTools: R, RStudio, Quarto\nData Source: Kaggle Car Prices Dataset\n\n\nProject Overview\nDrawing on my professional experience in the automotive industry, this project examines how vehicle characteristics and market valuations are associated with used car selling prices.\n\n\nResearch Objectives\n\nExamine the relationship between vehicle characteristics and selling prices.\nEvaluate the relationship between Manheim Market Report (MMR) valuations and actual selling prices.\nIdentify key predictors of vehicle prices through multiple linear regression.\n\n\n\nAnalytical Methods\n\nData cleaning and preparation\nDescriptive statistics\nData visualization\nCorrelation analysis\nMultiple linear regression\n\n\n\nOriginal Research Presentation\n\n\n\nUsed Car Price Analysis\n\n\nDownload Full PowerPoint Presentation\n\n\nSelected Research Slides\n\n\n\nResearch Slide\n\n\n\n\n\nStatistical Analysis\n\n\n\n\n\nResearch Results\n\n\n\n\nBusiness Applications\nThe analysis aims to support automotive dealerships in making informed purchasing decisions, developing pricing strategies, and reducing inventory investment risks.\nThe reproducible analytical report, codebook, and Reveal.js presentation are currently being reconstructed from the original dataset."
+  },
+  {
+    "objectID": "marketing-analytics.html#meridian-cloudops",
+    "href": "marketing-analytics.html#meridian-cloudops",
+    "title": "Marketing Analytics Projects",
+    "section": "02. Meridian CloudOps",
+    "text": "02. Meridian CloudOps\n\nB2B Pipeline Analytics Dashboard\nTools: Tableau, Business Intelligence, Data Visualization\n\n\nProject Overview\nThis project analyzes B2B sales pipeline performance across acquisition channels, product tiers, and customer segments.\n\n\nKey Performance Indicators\n\nPipeline volume and win rate\nAnnual Recurring Revenue (ARR)\nCustomer Acquisition Cost (CAC)\nSales cycle duration\nAccount health scores\nCustomer renewal probability\n\n\n\nKey Findings\n\n\n\nAcquisition Channel\nWin Rate\n\n\n\n\nPartner Referral\n38.7%\n\n\nPaid Digital\n11.6%\n\n\n\nPartner referrals demonstrated stronger conversion performance than paid digital in the analyzed dataset.\nThe findings highlight the importance of evaluating both pipeline volume and conversion efficiency when allocating marketing resources.\n\n\nInteractive Tableau Dashboard\nExplore Interactive Tableau Dashboard\n\n\nFull Analytics Report\n\n\nOpen Full Analytics Report"
+  },
+  {
+    "objectID": "marketing-analytics.html#cpp-farm-store",
+    "href": "marketing-analytics.html#cpp-farm-store",
+    "title": "Marketing Analytics Projects",
+    "section": "03. CPP Farm Store",
+    "text": "03. CPP Farm Store\n\nMarketing Performance Dashboard\nTools: Google Looker Studio\nProject Type: Team Project\n\n\nProject Overview\nThis project demonstrates how marketing dashboards can support performance measurement for an omnichannel retail business.\n\n\nKey Metrics\n\nWebsite traffic\nConversion rate\nRevenue\nProduct performance\nCustomer engagement\n\n\n\nProject Presentation\n\n\n\nCPP Farm Store Omnichannel Strategy\n\n\nDownload Full Project Presentation\n\n\n\n\n\n\nData Disclaimer\n\n\n\nThe dashboard uses simulated data for educational purposes. The results do not represent actual CPP Farm Store business performance."
+  },
+  {
+    "objectID": "marketing-analytics.html#website-traffic-analytics",
+    "href": "marketing-analytics.html#website-traffic-analytics",
+    "title": "Marketing Analytics Projects",
+    "section": "04. Website Traffic Analytics",
+    "text": "04. Website Traffic Analytics\n\nGoogle Analytics 4\nGoogle Analytics 4 has been successfully integrated into this portfolio website.\nThe analysis focuses on:\n\nActive users\nSessions\nPage views\nTraffic acquisition sources\nEngagement rate\nAverage engagement time\n\n\n\nData Collection Status\nInitial real-time website activity has been verified through Google Analytics 4.\nData collection is ongoing. Due to the limited observation period, initial findings will be interpreted as preliminary rather than representative of long-term website performance."
+  },
+  {
+    "objectID": "marketing-analytics.html#analytics-philosophy",
+    "href": "marketing-analytics.html#analytics-philosophy",
+    "title": "Marketing Analytics Projects",
+    "section": "Analytics Philosophy",
+    "text": "Analytics Philosophy\nMy approach to marketing analytics combines quantitative methods, visual storytelling, and business interpretation to transform data into actionable insights."
   },
   {
     "objectID": "about.html",
@@ -19,6 +96,27 @@
     "title": "About",
     "section": "",
     "text": "About this site\n\n1 + 1\n\n[1] 2"
+  },
+  {
+    "objectID": "projects/farm-store.html",
+    "href": "projects/farm-store.html",
+    "title": "CPP Farm Store",
+    "section": "",
+    "text": "Omnichannel marketing strategy and customer journey optimization.\nExplore the project"
+  },
+  {
+    "objectID": "projects/visual-merchandising.html",
+    "href": "projects/visual-merchandising.html",
+    "title": "Visual Merchandising",
+    "section": "",
+    "text": "Exploring visual branding, color psychology and retail customer experience.\nExplore the project"
+  },
+  {
+    "objectID": "projects/tableau-dashboard.html",
+    "href": "projects/tableau-dashboard.html",
+    "title": "Meridian CloudOps",
+    "section": "",
+    "text": "B2B pipeline performance and interactive Tableau dashboard.\nExplore the project"
   },
   {
     "objectID": "dashboard.html",
@@ -32,7 +130,70 @@
     "href": "resume.html",
     "title": "Resume",
     "section": "",
-    "text": "Content coming soon."
+    "text": "Digital marketing graduate student with a multidisciplinary background in interior design, marketing management, influencer partnerships, and e-commerce.\nExperienced in developing social media strategies, managing livestream commerce operations, creating digital content, and coordinating influencer collaborations. Passionate about integrating creative marketing strategies with data-driven business insights."
+  },
+  {
+    "objectID": "resume.html#professional-profile",
+    "href": "resume.html#professional-profile",
+    "title": "Resume",
+    "section": "",
+    "text": "Digital marketing graduate student with a multidisciplinary background in interior design, marketing management, influencer partnerships, and e-commerce.\nExperienced in developing social media strategies, managing livestream commerce operations, creating digital content, and coordinating influencer collaborations. Passionate about integrating creative marketing strategies with data-driven business insights."
+  },
+  {
+    "objectID": "resume.html#education",
+    "href": "resume.html#education",
+    "title": "Resume",
+    "section": "Education",
+    "text": "Education\n\nCalifornia State Polytechnic University, Pomona\nMaster of Science in Digital Marketing\nIn Progress | California, United States\nAreas of study:\n\nMarketing Research\nMarketing Analytics\nConsumer Behavior\nDigital Marketing Strategy\nData Visualization\nE-commerce\n\n\n\nPratt Institute\nInterior Design\nSeptember 2017 – June 2021 | New York, United States"
+  },
+  {
+    "objectID": "resume.html#professional-experience",
+    "href": "resume.html#professional-experience",
+    "title": "Resume",
+    "section": "Professional Experience",
+    "text": "Professional Experience\n\nChongqing Chuangling Automobile Sales Co., Ltd.\nMarketing Manager / Livestreamer\nMarch 2023 – February 2025 | Chongqing, China\n\nEstablished livestream sales operations for used and commercial vehicles, including team formation, studio setup, and workflow development.\nDeveloped livestream scripts and promotional strategies tailored to target audiences.\nProduced short-form video content, including scriptwriting, storyboarding, filming, and editing.\nManaged multi-platform social media promotions to generate leads and increase audience engagement.\nDelivered professional vehicle presentations and supported automotive sales activities.\n\n\n\nSuzhou Jitao Technology Co., Ltd.\nBusiness Operations & Influencer Partnership Specialist\nSeptember 2022 – October 2023 | Suzhou, China\n\nManaged influencer partnerships across Taobao and Douyin.\nCoordinated collaborations between more than 30 content creators and manufacturers.\nSupported product selection, promotional campaigns, and e-commerce sales.\nAssisted management with business negotiations and cross-departmental communication.\nMonitored project progress and supported the implementation of business initiatives.\n\n\n\nChongqing Nanan Porsche Sales Center\nOperations Intern\nFebruary 2022 – July 2022 | Chongqing, China\n\nProduced short-form marketing videos, including scriptwriting, on-camera presentations, and video editing.\nSupported WeChat Official Account content development and social media operations.\nCreated automotive photography and promotional video content.\nAssisted with customer events and digital marketing materials."
+  },
+  {
+    "objectID": "resume.html#professional-skills",
+    "href": "resume.html#professional-skills",
+    "title": "Resume",
+    "section": "Professional Skills",
+    "text": "Professional Skills\n\nMarketing & Business\n\nBrand Strategy and Positioning\nSocial Media Marketing\nInfluencer Marketing\nLivestream Commerce\nE-commerce Operations\nConsumer Behavior Analysis\nContent Strategy\nCustomer Journey Mapping\n\n\n\nData Analytics & Technology\n\n\n\nTool\nApplication\n\n\n\n\nR / RStudio\nData cleaning, statistical analysis and visualization\n\n\nTableau\nInteractive dashboards and business intelligence\n\n\nGoogle Analytics 4\nWebsite traffic and engagement analysis\n\n\nLooker Studio\nMarketing performance dashboards\n\n\nShopify\nE-commerce website development\n\n\nQuarto\nReproducible reports and presentations\n\n\nGitHub\nWebsite publishing and version control\n\n\n\n\n\nCreative & Design\n\nVisual Merchandising\nVisual Branding\nPhotography and Video Production\nGraphic Communication\nInterior and Spatial Design\nPresentation Design"
+  },
+  {
+    "objectID": "resume.html#selected-academic-projects",
+    "href": "resume.html#selected-academic-projects",
+    "title": "Resume",
+    "section": "Selected Academic Projects",
+    "text": "Selected Academic Projects\n\nCPP Farm Store — Omnichannel Marketing Strategy\nWellness Ranch — Digital Marketing Plan\nVisual Merchandising — The Changing Face of Retail\nUsed Car Price Analysis with R\nMeridian CloudOps — B2B Pipeline Analytics Dashboard\nBeige Theory — Shopify E-commerce Store (Ongoing)\n\nExplore Digital Marketing Projects\nExplore Marketing Analytics Projects"
+  },
+  {
+    "objectID": "resume.html#career-interests",
+    "href": "resume.html#career-interests",
+    "title": "Resume",
+    "section": "Career Interests",
+    "text": "Career Interests\nI am interested in professional opportunities that combine marketing analytics, brand strategy, social media marketing, and creative problem-solving.\nMy goal is to leverage my interdisciplinary background to develop effective marketing strategies supported by consumer insights and quantitative analysis."
+  },
+  {
+    "objectID": "projects/wellness-ranch.html",
+    "href": "projects/wellness-ranch.html",
+    "title": "Wellness Ranch",
+    "section": "",
+    "text": "Integrated digital marketing and brand positioning strategy.\nExplore the project"
+  },
+  {
+    "objectID": "projects/beige-theory.html",
+    "href": "projects/beige-theory.html",
+    "title": "Beige Theory",
+    "section": "",
+    "text": "An ongoing Shopify e-commerce and digital branding project.\nExplore the project"
+  },
+  {
+    "objectID": "projects/used-car-prices.html",
+    "href": "projects/used-car-prices.html",
+    "title": "Used Car Price Analysis",
+    "section": "",
+    "text": "Exploring key predictors of vehicle selling prices using R.\nExplore the project"
   },
   {
     "objectID": "index.html",
@@ -93,43 +254,120 @@
   {
     "objectID": "css-styling.html",
     "href": "css-styling.html",
-    "title": "CSS / SCSS Styling",
+    "title": "Website Styling with CSS and SCSS",
     "section": "",
-    "text": "Content coming soon."
+    "text": "CSS (Cascading Style Sheets) controls the visual appearance of a website, including typography, colors, spacing, layout, and responsive design.\nSCSS (Sassy CSS) extends CSS by introducing additional features such as variables, nesting, mixins, and reusable styling components.\nQuarto supports custom CSS and SCSS, allowing users to create professional websites beyond the default themes."
+  },
+  {
+    "objectID": "css-styling.html#introduction",
+    "href": "css-styling.html#introduction",
+    "title": "Website Styling with CSS and SCSS",
+    "section": "",
+    "text": "CSS (Cascading Style Sheets) controls the visual appearance of a website, including typography, colors, spacing, layout, and responsive design.\nSCSS (Sassy CSS) extends CSS by introducing additional features such as variables, nesting, mixins, and reusable styling components.\nQuarto supports custom CSS and SCSS, allowing users to create professional websites beyond the default themes."
+  },
+  {
+    "objectID": "css-styling.html#design-philosophy",
+    "href": "css-styling.html#design-philosophy",
+    "title": "Website Styling with CSS and SCSS",
+    "section": "Design Philosophy",
+    "text": "Design Philosophy\nDrawing on my background in interior design, I developed a neutral and minimalist visual identity for my portfolio website.\nThe design emphasizes readability, visual consistency, professional presentation, and intuitive navigation."
+  },
+  {
+    "objectID": "css-styling.html#brand-color-palette",
+    "href": "css-styling.html#brand-color-palette",
+    "title": "Website Styling with CSS and SCSS",
+    "section": "Brand Color Palette",
+    "text": "Brand Color Palette\n\n\n\n\n\nCream\n#FAF8F5\n\n\n\n\nBeige\n#F5F1EB\n\n\n\n\nTaupe\n#A89583\n\n\n\n\nBrown\n#705B49\n\n\n\n\nCharcoal\n#333333\n\n\nThe neutral color palette creates a cohesive visual experience while maintaining a professional appearance."
+  },
+  {
+    "objectID": "css-styling.html#connecting-css-to-quarto",
+    "href": "css-styling.html#connecting-css-to-quarto",
+    "title": "Website Styling with CSS and SCSS",
+    "section": "Connecting CSS to Quarto",
+    "text": "Connecting CSS to Quarto\nA custom CSS file can be connected to a Quarto website through the _quarto.yml configuration file.\nformat:\n  html:\n    theme: cosmo\n    css: styles.css\nThis configuration applies the custom stylesheet across the website’s standard HTML pages."
+  },
+  {
+    "objectID": "css-styling.html#css-variables",
+    "href": "css-styling.html#css-variables",
+    "title": "Website Styling with CSS and SCSS",
+    "section": "CSS Variables",
+    "text": "CSS Variables\nCSS variables allow designers to define reusable colors and other design properties.\n:root {\n  --cream: #FAF8F5;\n  --beige: #F5F1EB;\n  --brown: #705B49;\n  --charcoal: #333333;\n}\nThese variables help maintain a consistent brand identity and make future design updates more efficient."
+  },
+  {
+    "objectID": "css-styling.html#typography",
+    "href": "css-styling.html#typography",
+    "title": "Website Styling with CSS and SCSS",
+    "section": "Typography",
+    "text": "Typography\nTypography plays an important role in readability and visual hierarchy.\nbody {\n  font-family: \"Helvetica Neue\", Arial, sans-serif;\n  font-size: 16px;\n  line-height: 1.8;\n}\n\nh1, h2, h3 {\n  color: var(--brown);\n  font-weight: 600;\n}"
+  },
+  {
+    "objectID": "css-styling.html#custom-project-cards",
+    "href": "css-styling.html#custom-project-cards",
+    "title": "Website Styling with CSS and SCSS",
+    "section": "Custom Project Cards",
+    "text": "Custom Project Cards\nProject cards provide an organized way to showcase portfolio content.\n.project-card {\n  background-color: #FFFFFF;\n  border: 1px solid #E5DED5;\n  border-radius: 12px;\n  padding: 24px;\n  margin-bottom: 24px;\n}\n\nLive Demonstration\n\n\nBrand Strategy\nDeveloping marketing strategies that connect brand identity, consumer behavior, and business objectives.\n\n\nMarketing Analytics\nTransforming data into actionable insights through statistical analysis and visualization.\n\n\nSocial Media Marketing\nCreating engaging content and developing influencer marketing strategies to support brand growth."
+  },
+  {
+    "objectID": "css-styling.html#responsive-design",
+    "href": "css-styling.html#responsive-design",
+    "title": "Website Styling with CSS and SCSS",
+    "section": "Responsive Design",
+    "text": "Responsive Design\nResponsive design allows a website to adapt to different screen sizes, including desktop computers, tablets, and mobile devices.\n@media (max-width: 768px) {\n  h1 {\n    font-size: 1.9rem;\n  }\n\n  .project-card {\n    padding: 16px;\n  }\n}"
+  },
+  {
+    "objectID": "css-styling.html#css-versus-scss",
+    "href": "css-styling.html#css-versus-scss",
+    "title": "Website Styling with CSS and SCSS",
+    "section": "CSS versus SCSS",
+    "text": "CSS versus SCSS\n\n\n\nFeature\nCSS\nSCSS\n\n\n\n\nVariables\nCustom properties\nSass variables\n\n\nNesting\nSupported in modern CSS\nSupported\n\n\nMixins\nNot directly supported\nSupported\n\n\nCompilation\nNot required\nCompiled into CSS\n\n\nReusability\nSupported\nExtended capabilities\n\n\n\n\nSCSS Example\n$primary-color: #705B49;\n$background-color: #FAF8F5;\n\nbody {\n  background-color: $background-color;\n\n  h1 {\n    color: $primary-color;\n  }\n}\nSCSS is particularly useful for larger websites that require reusable styling components and more complex design systems.\nThis portfolio currently uses a custom CSS stylesheet. SCSS represents an additional approach for future website development."
+  },
+  {
+    "objectID": "css-styling.html#key-takeaways",
+    "href": "css-styling.html#key-takeaways",
+    "title": "Website Styling with CSS and SCSS",
+    "section": "Key Takeaways",
+    "text": "Key Takeaways\nThrough this exercise, I learned how custom styling can improve the professionalism, readability, and visual consistency of a Quarto website.\nThe CSS techniques demonstrated on this page are applied throughout my portfolio website, creating a consistent visual identity that reflects my professional background and career interests."
   },
   {
     "objectID": "digital-marketing.html",
     "href": "digital-marketing.html",
     "title": "Digital Marketing Projects",
     "section": "",
-    "text": "This collection showcases my academic projects in brand strategy, digital marketing, e-commerce, and visual communication. Each project explores how creative marketing strategies can address business challenges and improve customer experiences."
+    "text": "This collection showcases my academic projects in brand strategy, digital marketing, e-commerce, and visual communication."
+  },
+  {
+    "objectID": "digital-marketing.html#overview",
+    "href": "digital-marketing.html#overview",
+    "title": "Digital Marketing Projects",
+    "section": "",
+    "text": "This collection showcases my academic projects in brand strategy, digital marketing, e-commerce, and visual communication."
   },
   {
     "objectID": "digital-marketing.html#cpp-farm-store",
     "href": "digital-marketing.html#cpp-farm-store",
     "title": "Digital Marketing Projects",
-    "section": "CPP Farm Store",
-    "text": "CPP Farm Store\n\nOmnichannel Marketing Strategy\nProject Type: Team Project\nTools: Shopify, Google Merchant Center, Looker Studio, Canva\n\n\nProject Overview\nThis project focuses on developing an integrated omnichannel marketing strategy for the Cal Poly Pomona Farm Store, connecting online discovery with the physical shopping experience.\n\n\nKey Strategies\n\nCustomer journey mapping\nShopify e-commerce prototype\nIntegrated gift basket marketing campaign\nGoogle Merchant Center recommendations\nCustomer retention strategies\nMarketing performance measurement\n\n\n\nBusiness Recommendations\nThe proposed strategy aims to simplify online ordering, improve product visibility, and connect digital marketing activities with in-store pickup."
+    "section": "01. CPP Farm Store",
+    "text": "01. CPP Farm Store\n\nOmnichannel Marketing Strategy\nProject Type: Team Project\nTools: Shopify, Google Merchant Center, Looker Studio, Canva\n\n\nProject Overview\nThis project focuses on developing an integrated omnichannel marketing strategy for the Cal Poly Pomona Farm Store, connecting online discovery with the physical shopping experience.\n\n\nKey Strategies\n\nCustomer journey mapping\nShopify e-commerce prototype\nIntegrated gift basket marketing campaign\nGoogle Merchant Center recommendations\nCustomer retention strategies\nMarketing performance measurement\n\n\n\nProject Presentation\n\n\n\nCPP Farm Store\n\n\n\n\n\nOmnichannel Marketing Project\n\n\n\n\n\nMarketing Strategy\n\n\n\n\n\nMarketing Performance\n\n\nDownload Full PowerPoint Presentation\n\n\nBusiness Recommendations\nThe proposed strategy aims to simplify online ordering, improve product visibility, and connect digital marketing activities with in-store pickup."
   },
   {
     "objectID": "digital-marketing.html#wellness-ranch",
     "href": "digital-marketing.html#wellness-ranch",
     "title": "Digital Marketing Projects",
-    "section": "Wellness Ranch",
-    "text": "Wellness Ranch\n\nIntegrated Digital Marketing Plan\nProject Type: Team Project\nFocus: Brand Strategy, Social Media and Nonprofit Marketing\n\n\nProject Overview\nThis project develops a comprehensive digital marketing plan for Wellness Ranch, a nonprofit equine-assisted therapy organization.\n\n\nKey Strategies\n\nSWOT and competitive analysis\nMarket segmentation and brand positioning\nEmail marketing automation\nInfluencer marketing strategy\nSocial media content planning\nWebsite and SEO recommendations\n\n\n\nBusiness Recommendations\nThe proposed strategies aim to strengthen brand awareness, improve digital visibility, and increase community engagement among potential clients, volunteers, and donors."
+    "section": "02. Wellness Ranch",
+    "text": "02. Wellness Ranch\n\nIntegrated Digital Marketing Plan\nProject Type: Team Project\nFocus: Brand Strategy, Social Media and Nonprofit Marketing\n\n\nProject Overview\nThis project develops a comprehensive digital marketing plan for Wellness Ranch, a nonprofit equine-assisted therapy organization.\n\n\nKey Strategies\n\nSWOT and competitive analysis\nMarket segmentation and brand positioning\nEmail marketing automation\nInfluencer marketing strategy\nSocial media content planning\nWebsite and SEO recommendations\n\n\n\nProject Presentation\n\n\nView Full Presentation\n\n\nBusiness Recommendations\nThe proposed strategies aim to strengthen brand awareness, improve digital visibility, and increase community engagement among potential clients, volunteers, and donors."
   },
   {
     "objectID": "digital-marketing.html#visual-merchandising",
     "href": "digital-marketing.html#visual-merchandising",
     "title": "Digital Marketing Projects",
-    "section": "Visual Merchandising",
-    "text": "Visual Merchandising\n\nThe Changing Face of Retail\nProject Type: Individual Project\nFocus: Visual Branding and Consumer Behavior\n\n\nProject Overview\nThis project explores the relationship between visual merchandising, brand perception, and the retail customer experience.\nDrawing on my background in interior design, I examine how physical retail environments communicate brand identity and influence consumer behavior.\n\n\nAreas of Analysis\n\nStore layout and customer flow\nColor psychology\nLighting and atmosphere\nProduct presentation\nVisual brand identity\nRetail customer experience\n\n\n\nPractical Application\nThe project applies visual merchandising principles to the CPP Farm Store and proposes opportunities to improve its retail environment."
+    "section": "03. Visual Merchandising",
+    "text": "03. Visual Merchandising\n\nThe Changing Face of Retail\nProject Type: Individual Project\nFocus: Visual Branding and Consumer Behavior\n\n\nProject Overview\nDrawing on my background in interior design, this project explores the relationship between visual merchandising, brand perception, and the retail customer experience.\n\n\nAreas of Analysis\n\nStore layout and customer flow\nColor psychology\nLighting and atmosphere\nProduct presentation\nVisual brand identity\nRetail customer experience\n\n\n\nProject Presentation\n\n\nView Full Presentation\n\n\nPractical Application\nThe project explores how visual merchandising principles can support the retail environment and customer experience."
   },
   {
     "objectID": "digital-marketing.html#beige-theory",
     "href": "digital-marketing.html#beige-theory",
     "title": "Digital Marketing Projects",
-    "section": "Beige Theory",
-    "text": "Beige Theory\n\nShopify E-commerce Store\nProject Status: Work in Progress\nPlatform: Shopify\n\n\nProject Overview\nBeige Theory is a mock e-commerce store developed to explore the relationship between brand identity, digital merchandising, and online customer experience.\n\n\nProject Focus\n\nBrand identity development\nE-commerce website design\nProduct presentation\nDigital merchandising\nCustomer journey optimization\n\nThis project is currently under development and will continue to evolve as I expand my knowledge of e-commerce and digital marketing."
+    "section": "04. Beige Theory",
+    "text": "04. Beige Theory\n\nShopify E-commerce Store\nProject Status: Work in Progress\nPlatform: Shopify\n\n\nProject Overview\nBeige Theory is a mock e-commerce store developed to explore the relationship between brand identity, digital merchandising, and online customer experience.\n\n\nProject Focus\n\nBrand identity development\nE-commerce website design\nProduct presentation\nDigital merchandising\nCustomer journey optimization\n\nThis project is currently under development and will continue to evolve as I expand my knowledge of e-commerce and digital marketing."
   }
 ]

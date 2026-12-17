@@ -7,7 +7,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
 
 
-<title>CSS / SCSS Styling – Sandy Zhu | Portfolio</title>
+<title>Website Styling with CSS and SCSS – Sandy Zhu | Portfolio</title>
 <style>
 code{white-space: pre-wrap;}
 span.smallcaps{font-variant: small-caps;}
@@ -19,6 +19,41 @@ ul.task-list li input[type="checkbox"] {
   width: 0.8em;
   margin: 0 0.8em 0.2em -1em; /* quarto-specific, see https://github.com/quarto-dev/quarto-cli/issues/4556 */ 
   vertical-align: middle;
+}
+/* CSS for syntax highlighting */
+html { -webkit-text-size-adjust: 100%; }
+pre > code.sourceCode { white-space: pre; position: relative; }
+pre > code.sourceCode > span { display: inline-block; line-height: 1.25; }
+pre > code.sourceCode > span:empty { height: 1.2em; }
+.sourceCode { overflow: visible; }
+code.sourceCode > span { color: inherit; text-decoration: inherit; }
+div.sourceCode { margin: 1em 0; }
+pre.sourceCode { margin: 0; }
+@media screen {
+div.sourceCode { overflow: auto; }
+}
+@media print {
+pre > code.sourceCode { white-space: pre-wrap; }
+pre > code.sourceCode > span { text-indent: -5em; padding-left: 5em; }
+}
+pre.numberSource code
+  { counter-reset: source-line 0; }
+pre.numberSource code > span
+  { position: relative; left: -4em; counter-increment: source-line; }
+pre.numberSource code > span > a:first-child::before
+  { content: counter(source-line);
+    position: relative; left: -1em; text-align: right; vertical-align: baseline;
+    border: none; display: inline-block;
+    -webkit-touch-callout: none; -webkit-user-select: none;
+    -khtml-user-select: none; -moz-user-select: none;
+    -ms-user-select: none; user-select: none;
+    padding: 0 4px; width: 4em;
+  }
+pre.numberSource { margin-left: 3em;  padding-left: 4px; }
+div.sourceCode
+  {   }
+@media screen {
+pre > code.sourceCode > span > a:first-child::before { text-decoration: underline; }
 }
 </style>
 
@@ -145,15 +180,31 @@ gtag('config', 'G-RVSRJ741E8', { 'anonymize_ip': true});
 <div id="quarto-content" class="quarto-container page-columns page-rows-contents page-layout-article page-navbar">
 <!-- sidebar -->
 <!-- margin-sidebar -->
-    <div id="quarto-margin-sidebar" class="sidebar margin-sidebar zindex-bottom">
-        
+    <div id="quarto-margin-sidebar" class="sidebar margin-sidebar">
+        <nav id="TOC" role="doc-toc" class="toc-active">
+    <h2 id="toc-title">On this page</h2>
+   
+  <ul class="collapse">
+  <li><a href="#introduction" id="toc-introduction" class="nav-link active" data-scroll-target="#introduction">Introduction</a></li>
+  <li><a href="#design-philosophy" id="toc-design-philosophy" class="nav-link" data-scroll-target="#design-philosophy">Design Philosophy</a></li>
+  <li><a href="#brand-color-palette" id="toc-brand-color-palette" class="nav-link" data-scroll-target="#brand-color-palette">Brand Color Palette</a></li>
+  <li><a href="#connecting-css-to-quarto" id="toc-connecting-css-to-quarto" class="nav-link" data-scroll-target="#connecting-css-to-quarto">Connecting CSS to Quarto</a></li>
+  <li><a href="#css-variables" id="toc-css-variables" class="nav-link" data-scroll-target="#css-variables">CSS Variables</a></li>
+  <li><a href="#typography" id="toc-typography" class="nav-link" data-scroll-target="#typography">Typography</a></li>
+  <li><a href="#custom-project-cards" id="toc-custom-project-cards" class="nav-link" data-scroll-target="#custom-project-cards">Custom Project Cards</a></li>
+  <li><a href="#responsive-design" id="toc-responsive-design" class="nav-link" data-scroll-target="#responsive-design">Responsive Design</a></li>
+  <li><a href="#css-versus-scss" id="toc-css-versus-scss" class="nav-link" data-scroll-target="#css-versus-scss">CSS versus SCSS</a></li>
+  <li><a href="#key-takeaways" id="toc-key-takeaways" class="nav-link" data-scroll-target="#key-takeaways">Key Takeaways</a></li>
+  </ul>
+</nav>
     </div>
 <!-- main -->
 <main class="content" id="quarto-document-content">
 
 <header id="title-block-header" class="quarto-title-block default">
 <div class="quarto-title">
-<h1 class="title">CSS / SCSS Styling</h1>
+<h1 class="title">Website Styling with CSS and SCSS</h1>
+<p class="subtitle lead">Creating a Consistent and Professional Visual Identity</p>
 </div>
 
 
@@ -170,9 +221,188 @@ gtag('config', 'G-RVSRJ741E8', { 'anonymize_ip': true});
 </header>
 
 
-<p>Content coming soon.</p>
+<section id="introduction" class="level2">
+<h2 class="anchored" data-anchor-id="introduction">Introduction</h2>
+<p>CSS (Cascading Style Sheets) controls the visual appearance of a website, including typography, colors, spacing, layout, and responsive design.</p>
+<p>SCSS (Sassy CSS) extends CSS by introducing additional features such as variables, nesting, mixins, and reusable styling components.</p>
+<p>Quarto supports custom CSS and SCSS, allowing users to create professional websites beyond the default themes.</p>
+</section>
+<section id="design-philosophy" class="level2">
+<h2 class="anchored" data-anchor-id="design-philosophy">Design Philosophy</h2>
+<p>Drawing on my background in interior design, I developed a neutral and minimalist visual identity for my portfolio website.</p>
+<p>The design emphasizes readability, visual consistency, professional presentation, and intuitive navigation.</p>
+</section>
+<section id="brand-color-palette" class="level2">
+<h2 class="anchored" data-anchor-id="brand-color-palette">Brand Color Palette</h2>
+<div class="columns">
+<div class="column" style="width:20%;">
+<div style="background:#FAF8F5;height:80px;border:1px solid #ddd;">
+
+</div>
+<p><strong>Cream</strong></p>
+<p><code>#FAF8F5</code></p>
+</div><div class="column" style="width:20%;">
+<div style="background:#F5F1EB;height:80px;">
+
+</div>
+<p><strong>Beige</strong></p>
+<p><code>#F5F1EB</code></p>
+</div><div class="column" style="width:20%;">
+<div style="background:#A89583;height:80px;">
+
+</div>
+<p><strong>Taupe</strong></p>
+<p><code>#A89583</code></p>
+</div><div class="column" style="width:20%;">
+<div style="background:#705B49;height:80px;">
+
+</div>
+<p><strong>Brown</strong></p>
+<p><code>#705B49</code></p>
+</div><div class="column" style="width:20%;">
+<div style="background:#333333;height:80px;">
+
+</div>
+<p><strong>Charcoal</strong></p>
+<p><code>#333333</code></p>
+</div>
+</div>
+<p>The neutral color palette creates a cohesive visual experience while maintaining a professional appearance.</p>
+</section>
+<section id="connecting-css-to-quarto" class="level2">
+<h2 class="anchored" data-anchor-id="connecting-css-to-quarto">Connecting CSS to Quarto</h2>
+<p>A custom CSS file can be connected to a Quarto website through the <code>_quarto.yml</code> configuration file.</p>
+<div class="sourceCode" id="cb1"><pre class="sourceCode yaml code-with-copy"><code class="sourceCode yaml"><span id="cb1-1"><a href="#cb1-1" aria-hidden="true" tabindex="-1"></a><span class="fu">format</span><span class="kw">:</span></span>
+<span id="cb1-2"><a href="#cb1-2" aria-hidden="true" tabindex="-1"></a><span class="at">  </span><span class="fu">html</span><span class="kw">:</span></span>
+<span id="cb1-3"><a href="#cb1-3" aria-hidden="true" tabindex="-1"></a><span class="at">    </span><span class="fu">theme</span><span class="kw">:</span><span class="at"> cosmo</span></span>
+<span id="cb1-4"><a href="#cb1-4" aria-hidden="true" tabindex="-1"></a><span class="at">    </span><span class="fu">css</span><span class="kw">:</span><span class="at"> styles.css</span></span></code><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></pre></div>
+<p>This configuration applies the custom stylesheet across the website’s standard HTML pages.</p>
+</section>
+<section id="css-variables" class="level2">
+<h2 class="anchored" data-anchor-id="css-variables">CSS Variables</h2>
+<p>CSS variables allow designers to define reusable colors and other design properties.</p>
+<div class="sourceCode" id="cb2"><pre class="sourceCode css code-with-copy"><code class="sourceCode css"><span id="cb2-1"><a href="#cb2-1" aria-hidden="true" tabindex="-1"></a><span class="in">:root</span> {</span>
+<span id="cb2-2"><a href="#cb2-2" aria-hidden="true" tabindex="-1"></a>  <span class="va">--cream</span><span class="ch">:</span> <span class="cn">#FAF8F5</span><span class="op">;</span></span>
+<span id="cb2-3"><a href="#cb2-3" aria-hidden="true" tabindex="-1"></a>  <span class="va">--beige</span><span class="ch">:</span> <span class="cn">#F5F1EB</span><span class="op">;</span></span>
+<span id="cb2-4"><a href="#cb2-4" aria-hidden="true" tabindex="-1"></a>  <span class="va">--brown</span><span class="ch">:</span> <span class="cn">#705B49</span><span class="op">;</span></span>
+<span id="cb2-5"><a href="#cb2-5" aria-hidden="true" tabindex="-1"></a>  <span class="va">--charcoal</span><span class="ch">:</span> <span class="cn">#333333</span><span class="op">;</span></span>
+<span id="cb2-6"><a href="#cb2-6" aria-hidden="true" tabindex="-1"></a>}</span></code><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></pre></div>
+<p>These variables help maintain a consistent brand identity and make future design updates more efficient.</p>
+</section>
+<section id="typography" class="level2">
+<h2 class="anchored" data-anchor-id="typography">Typography</h2>
+<p>Typography plays an important role in readability and visual hierarchy.</p>
+<div class="sourceCode" id="cb3"><pre class="sourceCode css code-with-copy"><code class="sourceCode css"><span id="cb3-1"><a href="#cb3-1" aria-hidden="true" tabindex="-1"></a>body {</span>
+<span id="cb3-2"><a href="#cb3-2" aria-hidden="true" tabindex="-1"></a>  <span class="kw">font-family</span><span class="ch">:</span> <span class="st">"Helvetica Neue"</span><span class="op">,</span> <span class="dv">Arial</span><span class="op">,</span> <span class="dv">sans-serif</span><span class="op">;</span></span>
+<span id="cb3-3"><a href="#cb3-3" aria-hidden="true" tabindex="-1"></a>  <span class="kw">font-size</span><span class="ch">:</span> <span class="dv">16</span><span class="dt">px</span><span class="op">;</span></span>
+<span id="cb3-4"><a href="#cb3-4" aria-hidden="true" tabindex="-1"></a>  <span class="kw">line-height</span><span class="ch">:</span> <span class="dv">1.8</span><span class="op">;</span></span>
+<span id="cb3-5"><a href="#cb3-5" aria-hidden="true" tabindex="-1"></a>}</span>
+<span id="cb3-6"><a href="#cb3-6" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb3-7"><a href="#cb3-7" aria-hidden="true" tabindex="-1"></a>h1<span class="op">,</span> h2<span class="op">,</span> h3 {</span>
+<span id="cb3-8"><a href="#cb3-8" aria-hidden="true" tabindex="-1"></a>  <span class="kw">color</span><span class="ch">:</span> <span class="fu">var(</span><span class="va">--brown</span><span class="fu">)</span><span class="op">;</span></span>
+<span id="cb3-9"><a href="#cb3-9" aria-hidden="true" tabindex="-1"></a>  <span class="kw">font-weight</span><span class="ch">:</span> <span class="dv">600</span><span class="op">;</span></span>
+<span id="cb3-10"><a href="#cb3-10" aria-hidden="true" tabindex="-1"></a>}</span></code><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></pre></div>
+</section>
+<section id="custom-project-cards" class="level2">
+<h2 class="anchored" data-anchor-id="custom-project-cards">Custom Project Cards</h2>
+<p>Project cards provide an organized way to showcase portfolio content.</p>
+<div class="sourceCode" id="cb4"><pre class="sourceCode css code-with-copy"><code class="sourceCode css"><span id="cb4-1"><a href="#cb4-1" aria-hidden="true" tabindex="-1"></a><span class="fu">.project-card</span> {</span>
+<span id="cb4-2"><a href="#cb4-2" aria-hidden="true" tabindex="-1"></a>  <span class="kw">background-color</span><span class="ch">:</span> <span class="cn">#FFFFFF</span><span class="op">;</span></span>
+<span id="cb4-3"><a href="#cb4-3" aria-hidden="true" tabindex="-1"></a>  <span class="kw">border</span><span class="ch">:</span> <span class="dv">1</span><span class="dt">px</span> <span class="dv">solid</span> <span class="cn">#E5DED5</span><span class="op">;</span></span>
+<span id="cb4-4"><a href="#cb4-4" aria-hidden="true" tabindex="-1"></a>  <span class="kw">border-radius</span><span class="ch">:</span> <span class="dv">12</span><span class="dt">px</span><span class="op">;</span></span>
+<span id="cb4-5"><a href="#cb4-5" aria-hidden="true" tabindex="-1"></a>  <span class="kw">padding</span><span class="ch">:</span> <span class="dv">24</span><span class="dt">px</span><span class="op">;</span></span>
+<span id="cb4-6"><a href="#cb4-6" aria-hidden="true" tabindex="-1"></a>  <span class="kw">margin-bottom</span><span class="ch">:</span> <span class="dv">24</span><span class="dt">px</span><span class="op">;</span></span>
+<span id="cb4-7"><a href="#cb4-7" aria-hidden="true" tabindex="-1"></a>}</span></code><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></pre></div>
+<section id="live-demonstration" class="level3">
+<h3 class="anchored" data-anchor-id="live-demonstration">Live Demonstration</h3>
+</section>
+<section id="brand-strategy" class="level3 project-card">
+<h3 class="anchored" data-anchor-id="brand-strategy">Brand Strategy</h3>
+<p>Developing marketing strategies that connect brand identity, consumer behavior, and business objectives.</p>
+</section>
+<section id="marketing-analytics" class="level3 project-card">
+<h3 class="anchored" data-anchor-id="marketing-analytics">Marketing Analytics</h3>
+<p>Transforming data into actionable insights through statistical analysis and visualization.</p>
+</section>
+<section id="social-media-marketing" class="level3 project-card">
+<h3 class="anchored" data-anchor-id="social-media-marketing">Social Media Marketing</h3>
+<p>Creating engaging content and developing influencer marketing strategies to support brand growth.</p>
+</section>
+</section>
+<section id="responsive-design" class="level2">
+<h2 class="anchored" data-anchor-id="responsive-design">Responsive Design</h2>
+<p>Responsive design allows a website to adapt to different screen sizes, including desktop computers, tablets, and mobile devices.</p>
+<div class="sourceCode" id="cb5"><pre class="sourceCode css code-with-copy"><code class="sourceCode css"><span id="cb5-1"><a href="#cb5-1" aria-hidden="true" tabindex="-1"></a><span class="im">@media</span> <span class="fu">(</span><span class="kw">max-width</span><span class="ch">:</span> <span class="dv">768</span><span class="dt">px</span><span class="fu">)</span> {</span>
+<span id="cb5-2"><a href="#cb5-2" aria-hidden="true" tabindex="-1"></a>  h1 {</span>
+<span id="cb5-3"><a href="#cb5-3" aria-hidden="true" tabindex="-1"></a>    <span class="kw">font-size</span><span class="ch">:</span> <span class="dv">1.9</span><span class="dt">rem</span><span class="op">;</span></span>
+<span id="cb5-4"><a href="#cb5-4" aria-hidden="true" tabindex="-1"></a>  }</span>
+<span id="cb5-5"><a href="#cb5-5" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb5-6"><a href="#cb5-6" aria-hidden="true" tabindex="-1"></a>  <span class="fu">.project-card</span> {</span>
+<span id="cb5-7"><a href="#cb5-7" aria-hidden="true" tabindex="-1"></a>    <span class="kw">padding</span><span class="ch">:</span> <span class="dv">16</span><span class="dt">px</span><span class="op">;</span></span>
+<span id="cb5-8"><a href="#cb5-8" aria-hidden="true" tabindex="-1"></a>  }</span>
+<span id="cb5-9"><a href="#cb5-9" aria-hidden="true" tabindex="-1"></a>}</span></code><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></pre></div>
+</section>
+<section id="css-versus-scss" class="level2">
+<h2 class="anchored" data-anchor-id="css-versus-scss">CSS versus SCSS</h2>
+<table class="caption-top table">
+<thead>
+<tr class="header">
+<th>Feature</th>
+<th>CSS</th>
+<th>SCSS</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Variables</td>
+<td>Custom properties</td>
+<td>Sass variables</td>
+</tr>
+<tr class="even">
+<td>Nesting</td>
+<td>Supported in modern CSS</td>
+<td>Supported</td>
+</tr>
+<tr class="odd">
+<td>Mixins</td>
+<td>Not directly supported</td>
+<td>Supported</td>
+</tr>
+<tr class="even">
+<td>Compilation</td>
+<td>Not required</td>
+<td>Compiled into CSS</td>
+</tr>
+<tr class="odd">
+<td>Reusability</td>
+<td>Supported</td>
+<td>Extended capabilities</td>
+</tr>
+</tbody>
+</table>
+<section id="scss-example" class="level3">
+<h3 class="anchored" data-anchor-id="scss-example">SCSS Example</h3>
+<div class="sourceCode" id="cb6"><pre class="sourceCode scss code-with-copy"><code class="sourceCode scss"><span id="cb6-1"><a href="#cb6-1" aria-hidden="true" tabindex="-1"></a><span class="va">$primary-color</span>: <span class="cn">#705B49</span><span class="op">;</span></span>
+<span id="cb6-2"><a href="#cb6-2" aria-hidden="true" tabindex="-1"></a><span class="va">$background-color</span>: <span class="cn">#FAF8F5</span><span class="op">;</span></span>
+<span id="cb6-3"><a href="#cb6-3" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb6-4"><a href="#cb6-4" aria-hidden="true" tabindex="-1"></a>body {</span>
+<span id="cb6-5"><a href="#cb6-5" aria-hidden="true" tabindex="-1"></a>  <span class="kw">background-color</span>: <span class="va">$background-color</span><span class="op">;</span></span>
+<span id="cb6-6"><a href="#cb6-6" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb6-7"><a href="#cb6-7" aria-hidden="true" tabindex="-1"></a>  h1 {</span>
+<span id="cb6-8"><a href="#cb6-8" aria-hidden="true" tabindex="-1"></a>    <span class="kw">color</span>: <span class="va">$primary-color</span><span class="op">;</span></span>
+<span id="cb6-9"><a href="#cb6-9" aria-hidden="true" tabindex="-1"></a>  }</span>
+<span id="cb6-10"><a href="#cb6-10" aria-hidden="true" tabindex="-1"></a>}</span></code><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></pre></div>
+<p>SCSS is particularly useful for larger websites that require reusable styling components and more complex design systems.</p>
+<p>This portfolio currently uses a custom CSS stylesheet. SCSS represents an additional approach for future website development.</p>
+</section>
+</section>
+<section id="key-takeaways" class="level2">
+<h2 class="anchored" data-anchor-id="key-takeaways">Key Takeaways</h2>
+<p>Through this exercise, I learned how custom styling can improve the professionalism, readability, and visual consistency of a Quarto website.</p>
+<p>The CSS techniques demonstrated on this page are applied throughout my portfolio website, creating a consistent visual identity that reflects my professional background and career interests.</p>
 
 
+</section>
 
 </main> <!-- /main -->
 <script id="quarto-html-after-body" type="application/javascript">

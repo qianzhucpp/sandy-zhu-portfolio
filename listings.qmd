@@ -1,5 +1,54 @@
 ---
-title: "Quarto Listings"
+title: "Project Gallery"
+subtitle: "Organizing Portfolio Projects with Quarto Listings"
+listing:
+  contents: projects
+  type: grid
+  grid-columns: 2
+  categories: true
+  sort-ui: true
+  filter-ui: true
+  fields: [title, description, categories]
+toc: false
 ---
 
-Content coming soon.
+## About Quarto Listings
+
+Quarto Listings provide an automated way to organize and display website content using document metadata.
+
+Instead of manually creating links for every project, Quarto can generate a collection of project cards based on the information contained in individual Qmd files.
+
+## Applications in My Portfolio
+
+I use Quarto Listings to organize my digital marketing and marketing analytics projects.
+
+Visitors can browse projects, filter by category, and explore topics based on their professional interests.
+
+This approach improves website navigation and makes the portfolio easier to maintain as new projects are added.
+
+## How Listings Work
+
+Each project document contains YAML metadata, including a title, description, and categories.
+
+For example:
+
+```yaml
+title: "Used Car Price Analysis"
+description: "Exploring vehicle selling prices using R."
+categories: [Marketing Analytics, R]
+```
+
+The listing page automatically retrieves this information from the project directory.
+
+## Benefits of Quarto Listings
+
+- Automated content organization
+- Consistent project presentation
+- Category-based filtering
+- Search and sorting capabilities
+- Simplified website maintenance
+- Improved user experience
+
+## Project Collection
+
+Explore my academic projects in digital marketing, brand strategy, e-commerce, and marketing analytics.

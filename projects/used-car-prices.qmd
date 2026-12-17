@@ -1,0 +1,9 @@
+---
+title: "Used Car Price Analysis"
+description: "Exploring key predictors of vehicle selling prices using R."
+categories: [Marketing Analytics, R]
+---
+
+Exploring key predictors of vehicle selling prices using R.
+
+[Explore the project](../marketing-analytics.qmd)

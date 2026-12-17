@@ -1,0 +1,9 @@
+---
+title: "Meridian CloudOps"
+description: "B2B pipeline performance and interactive Tableau dashboard."
+categories: [Marketing Analytics, Tableau]
+---
+
+B2B pipeline performance and interactive Tableau dashboard.
+
+[Explore the project](../marketing-analytics.qmd)

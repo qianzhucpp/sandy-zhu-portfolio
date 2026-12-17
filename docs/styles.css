@@ -1,1 +1,160 @@
-/* css styles */
+/* Sandy Zhu - Portfolio Website */
+
+/* 1. Brand Color Palette */
+:root {
+  --cream: #FAF8F5;
+  --beige: #F5F1EB;
+  --taupe: #A89583;
+  --brown: #705B49;
+  --charcoal: #333333;
+}
+
+/* 2. Global Typography */
+body {
+  background-color: var(--cream);
+  color: var(--charcoal);
+  font-family: "Helvetica Neue", Arial, sans-serif;
+  font-size: 16px;
+  line-height: 1.8;
+}
+
+/* 3. Navigation Bar */
+.navbar {
+  background-color: var(--beige) !important;
+  border-bottom: 1px solid #DDD5CB;
+}
+
+.navbar-brand {
+  font-weight: 600;
+  letter-spacing: 1px;
+}
+
+.nav-link:hover {
+  color: var(--brown) !important;
+}
+
+/* 4. Headings */
+h1, h2, h3 {
+  color: var(--brown);
+  font-weight: 600;
+  letter-spacing: 0.3px;
+}
+
+h1 {
+  font-size: 2.5rem;
+}
+
+h2 {
+  margin-top: 2rem;
+  padding-bottom: 10px;
+  border-bottom: 1px solid #DDD5CB;
+}
+
+h3 {
+  font-size: 1.3rem;
+}
+
+/* 5. Hyperlinks */
+a {
+  color: var(--brown);
+}
+
+a:hover {
+  color: #49382B;
+}
+
+/* 6. Project Cards */
+.project-card {
+  background-color: #FFFFFF;
+  border: 1px solid #E5DED5;
+  border-radius: 12px;
+  padding: 24px;
+  margin-bottom: 24px;
+  box-shadow: 0 3px 12px rgba(0, 0, 0, 0.04);
+}
+
+/* 7. Buttons */
+.btn-primary {
+  background-color: var(--brown);
+  border-color: var(--brown);
+  color: white;
+  border-radius: 6px;
+}
+
+.btn-primary:hover {
+  background-color: #49382B;
+  border-color: #49382B;
+  color: white;
+}
+
+/* 8. Tables */
+table {
+  background-color: white;
+}
+
+thead {
+  background-color: var(--beige);
+}
+
+th, td {
+  padding: 12px;
+}
+
+/* 9. Images */
+img {
+  max-width: 100%;
+  height: auto;
+}
+
+/* 10. Footer */
+.nav-footer {
+  background-color: var(--beige);
+  color: var(--charcoal);
+  font-size: 0.85rem;
+}
+
+/* 11. Responsive Design */
+@media (max-width: 768px) {
+  h1 {
+    font-size: 1.9rem;
+  }
+
+  .project-card {
+    padding: 16px;
+  }
+}
+/* Portfolio Presentation Gallery */
+
+.carousel {
+  background-color: #FFFFFF;
+  border: 1px solid #DDD5CB;
+  border-radius: 12px;
+  overflow: hidden;
+  margin: 25px 0;
+}
+
+.carousel-item img {
+  width: 100%;
+  height: auto;
+  object-fit: contain;
+}
+
+.carousel-control-prev,
+.carousel-control-next {
+  width: 8%;
+}
+
+.carousel-control-prev-icon,
+.carousel-control-next-icon {
+  background-color: #705B49;
+  border-radius: 50%;
+  padding: 18px;
+  background-size: 50%;
+}
+
+.carousel-item p {
+  padding: 10px;
+  margin: 0;
+  color: #705B49;
+  font-size: 14px;
+}

@@ -1,5 +1,203 @@
 ---
-title: "CSS / SCSS Styling"
+title: "Website Styling with CSS and SCSS"
+subtitle: "Creating a Consistent and Professional Visual Identity"
+toc: true
 ---
 
-Content coming soon.
+## Introduction
+
+CSS (Cascading Style Sheets) controls the visual appearance of a website, including typography, colors, spacing, layout, and responsive design.
+
+SCSS (Sassy CSS) extends CSS by introducing additional features such as variables, nesting, mixins, and reusable styling components.
+
+Quarto supports custom CSS and SCSS, allowing users to create professional websites beyond the default themes.
+
+## Design Philosophy
+
+Drawing on my background in interior design, I developed a neutral and minimalist visual identity for my portfolio website.
+
+The design emphasizes readability, visual consistency, professional presentation, and intuitive navigation.
+
+## Brand Color Palette
+
+::: {.columns}
+
+::: {.column width="20%"}
+<div style="background:#FAF8F5;height:80px;border:1px solid #ddd;"></div>
+
+**Cream**
+
+`#FAF8F5`
+:::
+
+::: {.column width="20%"}
+<div style="background:#F5F1EB;height:80px;"></div>
+
+**Beige**
+
+`#F5F1EB`
+:::
+
+::: {.column width="20%"}
+<div style="background:#A89583;height:80px;"></div>
+
+**Taupe**
+
+`#A89583`
+:::
+
+::: {.column width="20%"}
+<div style="background:#705B49;height:80px;"></div>
+
+**Brown**
+
+`#705B49`
+:::
+
+::: {.column width="20%"}
+<div style="background:#333333;height:80px;"></div>
+
+**Charcoal**
+
+`#333333`
+:::
+
+:::
+
+The neutral color palette creates a cohesive visual experience while maintaining a professional appearance.
+
+## Connecting CSS to Quarto
+
+A custom CSS file can be connected to a Quarto website through the `_quarto.yml` configuration file.
+
+```yaml
+format:
+  html:
+    theme: cosmo
+    css: styles.css
+```
+
+This configuration applies the custom stylesheet across the website's standard HTML pages.
+
+## CSS Variables
+
+CSS variables allow designers to define reusable colors and other design properties.
+
+```css
+:root {
+  --cream: #FAF8F5;
+  --beige: #F5F1EB;
+  --brown: #705B49;
+  --charcoal: #333333;
+}
+```
+
+These variables help maintain a consistent brand identity and make future design updates more efficient.
+
+## Typography
+
+Typography plays an important role in readability and visual hierarchy.
+
+```css
+body {
+  font-family: "Helvetica Neue", Arial, sans-serif;
+  font-size: 16px;
+  line-height: 1.8;
+}
+
+h1, h2, h3 {
+  color: var(--brown);
+  font-weight: 600;
+}
+```
+
+## Custom Project Cards
+
+Project cards provide an organized way to showcase portfolio content.
+
+```css
+.project-card {
+  background-color: #FFFFFF;
+  border: 1px solid #E5DED5;
+  border-radius: 12px;
+  padding: 24px;
+  margin-bottom: 24px;
+}
+```
+
+### Live Demonstration
+
+::: {.project-card}
+
+### Brand Strategy
+
+Developing marketing strategies that connect brand identity, consumer behavior, and business objectives.
+
+:::
+
+::: {.project-card}
+
+### Marketing Analytics
+
+Transforming data into actionable insights through statistical analysis and visualization.
+
+:::
+
+::: {.project-card}
+
+### Social Media Marketing
+
+Creating engaging content and developing influencer marketing strategies to support brand growth.
+
+:::
+
+## Responsive Design
+
+Responsive design allows a website to adapt to different screen sizes, including desktop computers, tablets, and mobile devices.
+
+```css
+@media (max-width: 768px) {
+  h1 {
+    font-size: 1.9rem;
+  }
+
+  .project-card {
+    padding: 16px;
+  }
+}
+```
+
+## CSS versus SCSS
+
+| Feature | CSS | SCSS |
+|---------|-----|------|
+| Variables | Custom properties | Sass variables |
+| Nesting | Supported in modern CSS | Supported |
+| Mixins | Not directly supported | Supported |
+| Compilation | Not required | Compiled into CSS |
+| Reusability | Supported | Extended capabilities |
+
+### SCSS Example
+
+```scss
+$primary-color: #705B49;
+$background-color: #FAF8F5;
+
+body {
+  background-color: $background-color;
+
+  h1 {
+    color: $primary-color;
+  }
+}
+```
+
+SCSS is particularly useful for larger websites that require reusable styling components and more complex design systems.
+
+This portfolio currently uses a custom CSS stylesheet. SCSS represents an additional approach for future website development.
+
+## Key Takeaways
+
+Through this exercise, I learned how custom styling can improve the professionalism, readability, and visual consistency of a Quarto website.
+
+The CSS techniques demonstrated on this page are applied throughout my portfolio website, creating a consistent visual identity that reflects my professional background and career interests.

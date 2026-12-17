@@ -7,7 +7,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
 
 
-<title>Quarto Listings – Sandy Zhu | Portfolio</title>
+<title>Project Gallery – Sandy Zhu | Portfolio</title>
 <style>
 code{white-space: pre-wrap;}
 span.smallcaps{font-variant: small-caps;}
@@ -20,6 +20,41 @@ ul.task-list li input[type="checkbox"] {
   margin: 0 0.8em 0.2em -1em; /* quarto-specific, see https://github.com/quarto-dev/quarto-cli/issues/4556 */ 
   vertical-align: middle;
 }
+/* CSS for syntax highlighting */
+html { -webkit-text-size-adjust: 100%; }
+pre > code.sourceCode { white-space: pre; position: relative; }
+pre > code.sourceCode > span { display: inline-block; line-height: 1.25; }
+pre > code.sourceCode > span:empty { height: 1.2em; }
+.sourceCode { overflow: visible; }
+code.sourceCode > span { color: inherit; text-decoration: inherit; }
+div.sourceCode { margin: 1em 0; }
+pre.sourceCode { margin: 0; }
+@media screen {
+div.sourceCode { overflow: auto; }
+}
+@media print {
+pre > code.sourceCode { white-space: pre-wrap; }
+pre > code.sourceCode > span { text-indent: -5em; padding-left: 5em; }
+}
+pre.numberSource code
+  { counter-reset: source-line 0; }
+pre.numberSource code > span
+  { position: relative; left: -4em; counter-increment: source-line; }
+pre.numberSource code > span > a:first-child::before
+  { content: counter(source-line);
+    position: relative; left: -1em; text-align: right; vertical-align: baseline;
+    border: none; display: inline-block;
+    -webkit-touch-callout: none; -webkit-user-select: none;
+    -khtml-user-select: none; -moz-user-select: none;
+    -ms-user-select: none; user-select: none;
+    padding: 0 4px; width: 4em;
+  }
+pre.numberSource { margin-left: 3em;  padding-left: 4px; }
+div.sourceCode
+  {   }
+@media screen {
+pre > code.sourceCode > span > a:first-child::before { text-decoration: underline; }
+}
 </style>
 
 
@@ -30,6 +65,8 @@ ul.task-list li input[type="checkbox"] {
 <script src="site_libs/quarto-search/fuse.min.js"></script>
 <script src="site_libs/quarto-search/quarto-search.js"></script>
 <meta name="quarto:offset" content="./">
+<script src="site_libs/quarto-listing/list.min.js"></script>
+<script src="site_libs/quarto-listing/quarto-listing.js"></script>
 <script src="site_libs/quarto-html/quarto.js" type="module"></script>
 <script src="site_libs/quarto-html/tabsets/tabsets.js" type="module"></script>
 <script src="site_libs/quarto-html/popper.min.js"></script>
@@ -67,6 +104,35 @@ ul.task-list li input[type="checkbox"] {
     "search-label": "Search"
   }
 }</script>
+<script>
+
+  window.document.addEventListener("DOMContentLoaded", function (_event) {
+    const listingTargetEl = window.document.querySelector('#listing-listing .list');
+    if (!listingTargetEl) {
+      // No listing discovered, do not attach.
+      return; 
+    }
+
+    const options = {
+      valueNames: ['listing-title','listing-description','listing-categories',{ data: ['index'] },{ data: ['categories'] },{ data: ['listing-date-sort'] },{ data: ['listing-file-modified-sort'] }],
+      
+      searchColumns: ["listing-title","listing-author","listing-image","listing-description","listing-categories"],
+    };
+
+    window['quarto-listings'] = window['quarto-listings'] || {};
+    window['quarto-listings']['listing-listing'] = new List('listing-listing', options);
+
+    if (window['quarto-listing-loaded']) {
+      window['quarto-listing-loaded']();
+    }
+  });
+
+  window.addEventListener('hashchange',() => {
+    if (window['quarto-listing-loaded']) {
+      window['quarto-listing-loaded']();
+    }
+  })
+  </script>
 <script async="" src="https://www.googletagmanager.com/gtag/js?id=G-RVSRJ741E8"></script>
 
 <script type="text/javascript">
@@ -78,6 +144,35 @@ gtag('config', 'G-RVSRJ741E8', { 'anonymize_ip': true});
 </script>
 <style>html{ scroll-behavior: smooth; }</style>
 
+  <script src="https://cdnjs.cloudflare.com/polyfill/v3/polyfill.min.js?features=es6"></script>
+  <script src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-chtml-full.js" type="text/javascript"></script>
+
+<script type="text/javascript">
+const typesetMath = (el) => {
+  if (window.MathJax) {
+    // MathJax Typeset
+    window.MathJax.typeset([el]);
+  } else if (window.katex) {
+    // KaTeX Render
+    var mathElements = el.getElementsByClassName("math");
+    var macros = [];
+    for (var i = 0; i < mathElements.length; i++) {
+      var texText = mathElements[i].firstChild;
+      if (mathElements[i].tagName == "SPAN") {
+        window.katex.render(texText.data, mathElements[i], {
+          displayMode: mathElements[i].classList.contains('display'),
+          throwOnError: false,
+          macros: macros,
+          fleqn: false
+        });
+      }
+    }
+  }
+}
+window.Quarto = {
+  typesetMath
+};
+</script>
 
 <link rel="stylesheet" href="styles.css">
 </head>
@@ -145,15 +240,15 @@ gtag('config', 'G-RVSRJ741E8', { 'anonymize_ip': true});
 <div id="quarto-content" class="quarto-container page-columns page-rows-contents page-layout-article page-navbar">
 <!-- sidebar -->
 <!-- margin-sidebar -->
-    <div id="quarto-margin-sidebar" class="sidebar margin-sidebar zindex-bottom">
-        
-    </div>
+    <div id="quarto-margin-sidebar" class="sidebar margin-sidebar">
+    <h5 class="quarto-listing-category-title">Categories</h5><div class="quarto-listing-category category-default"><div class="category" data-category="">All <span class="quarto-category-count">(6)</span></div><div class="category" data-category="QnJhbmQlMjBTdHJhdGVneQ==">Brand Strategy <span class="quarto-category-count">(2)</span></div><div class="category" data-category="Q29uc3VtZXIlMjBCZWhhdmlvcg==">Consumer Behavior <span class="quarto-category-count">(1)</span></div><div class="category" data-category="RGlnaXRhbCUyME1hcmtldGluZw==">Digital Marketing <span class="quarto-category-count">(2)</span></div><div class="category" data-category="RS1jb21tZXJjZQ==">E-commerce <span class="quarto-category-count">(2)</span></div><div class="category" data-category="TWFya2V0aW5nJTIwQW5hbHl0aWNz">Marketing Analytics <span class="quarto-category-count">(2)</span></div><div class="category" data-category="Ug==">R <span class="quarto-category-count">(1)</span></div><div class="category" data-category="U29jaWFsJTIwTWVkaWE=">Social Media <span class="quarto-category-count">(1)</span></div><div class="category" data-category="VGFibGVhdQ==">Tableau <span class="quarto-category-count">(1)</span></div></div></div>
 <!-- main -->
 <main class="content" id="quarto-document-content">
 
 <header id="title-block-header" class="quarto-title-block default">
 <div class="quarto-title">
-<h1 class="title">Quarto Listings</h1>
+<h1 class="title">Project Gallery</h1>
+<p class="subtitle lead">Organizing Portfolio Projects with Quarto Listings</p>
 </div>
 
 
@@ -170,11 +265,186 @@ gtag('config', 'G-RVSRJ741E8', { 'anonymize_ip': true});
 </header>
 
 
-<p>Content coming soon.</p>
+<section id="about-quarto-listings" class="level2">
+<h2 class="anchored" data-anchor-id="about-quarto-listings">About Quarto Listings</h2>
+<p>Quarto Listings provide an automated way to organize and display website content using document metadata.</p>
+<p>Instead of manually creating links for every project, Quarto can generate a collection of project cards based on the information contained in individual Qmd files.</p>
+</section>
+<section id="applications-in-my-portfolio" class="level2">
+<h2 class="anchored" data-anchor-id="applications-in-my-portfolio">Applications in My Portfolio</h2>
+<p>I use Quarto Listings to organize my digital marketing and marketing analytics projects.</p>
+<p>Visitors can browse projects, filter by category, and explore topics based on their professional interests.</p>
+<p>This approach improves website navigation and makes the portfolio easier to maintain as new projects are added.</p>
+</section>
+<section id="how-listings-work" class="level2">
+<h2 class="anchored" data-anchor-id="how-listings-work">How Listings Work</h2>
+<p>Each project document contains YAML metadata, including a title, description, and categories.</p>
+<p>For example:</p>
+<div class="sourceCode" id="cb1"><pre class="sourceCode yaml code-with-copy"><code class="sourceCode yaml"><span id="cb1-1"><a href="#cb1-1" aria-hidden="true" tabindex="-1"></a><span class="fu">title</span><span class="kw">:</span><span class="at"> </span><span class="st">"Used Car Price Analysis"</span></span>
+<span id="cb1-2"><a href="#cb1-2" aria-hidden="true" tabindex="-1"></a><span class="fu">description</span><span class="kw">:</span><span class="at"> </span><span class="st">"Exploring vehicle selling prices using R."</span></span>
+<span id="cb1-3"><a href="#cb1-3" aria-hidden="true" tabindex="-1"></a><span class="fu">categories</span><span class="kw">:</span><span class="at"> </span><span class="kw">[</span><span class="at">Marketing Analytics</span><span class="kw">,</span><span class="at"> R</span><span class="kw">]</span></span></code><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></pre></div>
+<p>The listing page automatically retrieves this information from the project directory.</p>
+</section>
+<section id="benefits-of-quarto-listings" class="level2">
+<h2 class="anchored" data-anchor-id="benefits-of-quarto-listings">Benefits of Quarto Listings</h2>
+<ul>
+<li>Automated content organization</li>
+<li>Consistent project presentation</li>
+<li>Category-based filtering</li>
+<li>Search and sorting capabilities</li>
+<li>Simplified website maintenance</li>
+<li>Improved user experience</li>
+</ul>
+</section>
+<section id="project-collection" class="level2">
+<h2 class="anchored" data-anchor-id="project-collection">Project Collection</h2>
+<p>Explore my academic projects in digital marketing, brand strategy, e-commerce, and marketing analytics.</p>
 
 
 
-</main> <!-- /main -->
+</section>
+
+<div class="quarto-listing quarto-listing-container-grid" id="listing-listing">
+<div class="listing-actions-group">
+   <div class="input-group input-group-sm quarto-listing-sort">
+    <span class="input-group-text"><i class="bi bi-sort-down"></i></span>
+    <select id="listing-listing-sort" class="form-select" aria-label="Order By" onchange="window['quarto-listings']['listing-listing'].sort(this.options[this.selectedIndex].value, { order: this.options[this.selectedIndex].getAttribute('data-direction')})">
+      <option value="" disabled="" selected="" hidden="">Order By</option>
+      <option value="index" data-direction="asc">Default</option>
+      <option value="listing-title" data-direction="asc">
+        Title
+      </option>
+    </select>
+  </div>
+    <div class="input-group input-group-sm quarto-listing-filter">
+      <span class="input-group-text"><i class="bi bi-search"></i></span>
+      <input type="text" class="search form-control" placeholder="Filter">
+    </div>
+</div>
+<div class="list grid quarto-listing-cols-2">
+<div class="g-col-1" data-index="0" data-categories="RS1jb21tZXJjZSUyQ0RpZ2l0YWwlMjBNYXJrZXRpbmc=" data-listing-file-modified-sort="1797464514488" data-listing-reading-time-sort="1" data-listing-word-count-sort="10">
+<a href="./projects/beige-theory.html" class="quarto-grid-link">
+<div class="quarto-grid-item card h-100 card-left">
+<div class="card-body post-contents">
+<h5 class="no-anchor card-title listing-title">
+Beige Theory
+</h5>
+<div class="listing-categories">
+
+<div class="listing-category" onclick="window.quartoListingCategory('RS1jb21tZXJjZQ=='); return false;">E-commerce</div>
+
+<div class="listing-category" onclick="window.quartoListingCategory('RGlnaXRhbCUyME1hcmtldGluZw=='); return false;">Digital Marketing</div>
+
+</div>
+<div class="card-text listing-description delink">
+<p>An ongoing Shopify e-commerce and digital branding project.</p>
+</div>
+</div>
+</div></a>
+</div>
+<div class="g-col-1" data-index="1" data-categories="RGlnaXRhbCUyME1hcmtldGluZyUyQ0UtY29tbWVyY2U=" data-listing-file-modified-sort="1797464514488" data-listing-reading-time-sort="1" data-listing-word-count-sort="9">
+<a href="./projects/farm-store.html" class="quarto-grid-link">
+<div class="quarto-grid-item card h-100 card-left">
+<div class="card-body post-contents">
+<h5 class="no-anchor card-title listing-title">
+CPP Farm Store
+</h5>
+<div class="listing-categories">
+
+<div class="listing-category" onclick="window.quartoListingCategory('RGlnaXRhbCUyME1hcmtldGluZw=='); return false;">Digital Marketing</div>
+
+<div class="listing-category" onclick="window.quartoListingCategory('RS1jb21tZXJjZQ=='); return false;">E-commerce</div>
+
+</div>
+<div class="card-text listing-description delink">
+<p>Omnichannel marketing strategy and customer journey optimization.</p>
+</div>
+</div>
+</div></a>
+</div>
+<div class="g-col-1" data-index="2" data-categories="TWFya2V0aW5nJTIwQW5hbHl0aWNzJTJDVGFibGVhdQ==" data-listing-file-modified-sort="1797464514489" data-listing-reading-time-sort="1" data-listing-word-count-sort="9">
+<a href="./projects/tableau-dashboard.html" class="quarto-grid-link">
+<div class="quarto-grid-item card h-100 card-left">
+<div class="card-body post-contents">
+<h5 class="no-anchor card-title listing-title">
+Meridian CloudOps
+</h5>
+<div class="listing-categories">
+
+<div class="listing-category" onclick="window.quartoListingCategory('TWFya2V0aW5nJTIwQW5hbHl0aWNz'); return false;">Marketing Analytics</div>
+
+<div class="listing-category" onclick="window.quartoListingCategory('VGFibGVhdQ=='); return false;">Tableau</div>
+
+</div>
+<div class="card-text listing-description delink">
+<p>B2B pipeline performance and interactive Tableau dashboard.</p>
+</div>
+</div>
+</div></a>
+</div>
+<div class="g-col-1" data-index="3" data-categories="TWFya2V0aW5nJTIwQW5hbHl0aWNzJTJDUg==" data-listing-file-modified-sort="1797464514488" data-listing-reading-time-sort="1" data-listing-word-count-sort="11">
+<a href="./projects/used-car-prices.html" class="quarto-grid-link">
+<div class="quarto-grid-item card h-100 card-left">
+<div class="card-body post-contents">
+<h5 class="no-anchor card-title listing-title">
+Used Car Price Analysis
+</h5>
+<div class="listing-categories">
+
+<div class="listing-category" onclick="window.quartoListingCategory('TWFya2V0aW5nJTIwQW5hbHl0aWNz'); return false;">Marketing Analytics</div>
+
+<div class="listing-category" onclick="window.quartoListingCategory('Ug=='); return false;">R</div>
+
+</div>
+<div class="card-text listing-description delink">
+<p>Exploring key predictors of vehicle selling prices using R.</p>
+</div>
+</div>
+</div></a>
+</div>
+<div class="g-col-1" data-index="4" data-categories="QnJhbmQlMjBTdHJhdGVneSUyQ0NvbnN1bWVyJTIwQmVoYXZpb3I=" data-listing-file-modified-sort="1797464514488" data-listing-reading-time-sort="1" data-listing-word-count-sort="11">
+<a href="./projects/visual-merchandising.html" class="quarto-grid-link">
+<div class="quarto-grid-item card h-100 card-left">
+<div class="card-body post-contents">
+<h5 class="no-anchor card-title listing-title">
+Visual Merchandising
+</h5>
+<div class="listing-categories">
+
+<div class="listing-category" onclick="window.quartoListingCategory('QnJhbmQlMjBTdHJhdGVneQ=='); return false;">Brand Strategy</div>
+
+<div class="listing-category" onclick="window.quartoListingCategory('Q29uc3VtZXIlMjBCZWhhdmlvcg=='); return false;">Consumer Behavior</div>
+
+</div>
+<div class="card-text listing-description delink">
+<p>Exploring visual branding, color psychology and retail customer experience.</p>
+</div>
+</div>
+</div></a>
+</div>
+<div class="g-col-1" data-index="5" data-categories="QnJhbmQlMjBTdHJhdGVneSUyQ1NvY2lhbCUyME1lZGlh" data-listing-file-modified-sort="1797464514488" data-listing-reading-time-sort="1" data-listing-word-count-sort="9">
+<a href="./projects/wellness-ranch.html" class="quarto-grid-link">
+<div class="quarto-grid-item card h-100 card-left">
+<div class="card-body post-contents">
+<h5 class="no-anchor card-title listing-title">
+Wellness Ranch
+</h5>
+<div class="listing-categories">
+
+<div class="listing-category" onclick="window.quartoListingCategory('QnJhbmQlMjBTdHJhdGVneQ=='); return false;">Brand Strategy</div>
+
+<div class="listing-category" onclick="window.quartoListingCategory('U29jaWFsJTIwTWVkaWE='); return false;">Social Media</div>
+
+</div>
+<div class="card-text listing-description delink">
+<p>Integrated digital marketing and brand positioning strategy.</p>
+</div>
+</div>
+</div></a>
+</div>
+</div>
+<div class="listing-no-matching d-none">No matching items</div>
+</div></main> <!-- /main -->
 <script id="quarto-html-after-body" type="application/javascript">
   window.document.addEventListener("DOMContentLoaded", function (event) {
     const icon = "";

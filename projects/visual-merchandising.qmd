@@ -1,0 +1,9 @@
+---
+title: "Visual Merchandising"
+description: "Exploring visual branding, color psychology and retail customer experience."
+categories: [Brand Strategy, Consumer Behavior]
+---
+
+Exploring visual branding, color psychology and retail customer experience.
+
+[Explore the project](../digital-marketing.qmd)

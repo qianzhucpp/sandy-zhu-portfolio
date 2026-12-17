@@ -1,0 +1,9 @@
+---
+title: "Wellness Ranch"
+description: "Integrated digital marketing and brand positioning strategy."
+categories: [Brand Strategy, Social Media]
+---
+
+Integrated digital marketing and brand positioning strategy.
+
+[Explore the project](../digital-marketing.qmd)

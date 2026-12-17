@@ -1,7 +1,9 @@
 project:
   type: website
   output-dir: docs
-
+  resources:
+    - "assets/**"
+    - "images/**"
 website:
   title: "Sandy Zhu | Portfolio"
   site-url: "https://qianzhucpp.github.io/sandy-zhu-portfolio/"

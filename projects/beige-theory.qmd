@@ -1,0 +1,9 @@
+---
+title: "Beige Theory"
+description: "An ongoing Shopify e-commerce and digital branding project."
+categories: [E-commerce, Digital Marketing]
+---
+
+An ongoing Shopify e-commerce and digital branding project.
+
+[Explore the project](../digital-marketing.qmd)

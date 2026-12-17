@@ -1,5 +1,124 @@
 ---
 title: "Resume"
+subtitle: "Professional Experience, Education & Skills"
+toc: true
 ---
 
-Content coming soon.
+## Professional Profile
+
+Digital marketing graduate student with a multidisciplinary background in interior design, marketing management, influencer partnerships, and e-commerce.
+
+Experienced in developing social media strategies, managing livestream commerce operations, creating digital content, and coordinating influencer collaborations. Passionate about integrating creative marketing strategies with data-driven business insights.
+
+## Education
+
+### California State Polytechnic University, Pomona
+
+**Master of Science in Digital Marketing**
+
+In Progress | California, United States
+
+Areas of study:
+
+- Marketing Research
+- Marketing Analytics
+- Consumer Behavior
+- Digital Marketing Strategy
+- Data Visualization
+- E-commerce
+
+### Pratt Institute
+
+**Interior Design**
+
+September 2017 – June 2021 | New York, United States
+
+## Professional Experience
+
+### Chongqing Chuangling Automobile Sales Co., Ltd.
+
+**Marketing Manager / Livestreamer**
+
+March 2023 – February 2025 | Chongqing, China
+
+- Established livestream sales operations for used and commercial vehicles, including team formation, studio setup, and workflow development.
+- Developed livestream scripts and promotional strategies tailored to target audiences.
+- Produced short-form video content, including scriptwriting, storyboarding, filming, and editing.
+- Managed multi-platform social media promotions to generate leads and increase audience engagement.
+- Delivered professional vehicle presentations and supported automotive sales activities.
+
+### Suzhou Jitao Technology Co., Ltd.
+
+**Business Operations & Influencer Partnership Specialist**
+
+September 2022 – October 2023 | Suzhou, China
+
+- Managed influencer partnerships across Taobao and Douyin.
+- Coordinated collaborations between more than 30 content creators and manufacturers.
+- Supported product selection, promotional campaigns, and e-commerce sales.
+- Assisted management with business negotiations and cross-departmental communication.
+- Monitored project progress and supported the implementation of business initiatives.
+
+### Chongqing Nanan Porsche Sales Center
+
+**Operations Intern**
+
+February 2022 – July 2022 | Chongqing, China
+
+- Produced short-form marketing videos, including scriptwriting, on-camera presentations, and video editing.
+- Supported WeChat Official Account content development and social media operations.
+- Created automotive photography and promotional video content.
+- Assisted with customer events and digital marketing materials.
+
+## Professional Skills
+
+### Marketing & Business
+
+- Brand Strategy and Positioning
+- Social Media Marketing
+- Influencer Marketing
+- Livestream Commerce
+- E-commerce Operations
+- Consumer Behavior Analysis
+- Content Strategy
+- Customer Journey Mapping
+
+### Data Analytics & Technology
+
+| Tool | Application |
+|------|-------------|
+| R / RStudio | Data cleaning, statistical analysis and visualization |
+| Tableau | Interactive dashboards and business intelligence |
+| Google Analytics 4 | Website traffic and engagement analysis |
+| Looker Studio | Marketing performance dashboards |
+| Shopify | E-commerce website development |
+| Quarto | Reproducible reports and presentations |
+| GitHub | Website publishing and version control |
+
+### Creative & Design
+
+- Visual Merchandising
+- Visual Branding
+- Photography and Video Production
+- Graphic Communication
+- Interior and Spatial Design
+- Presentation Design
+
+## Selected Academic Projects
+
+- CPP Farm Store — Omnichannel Marketing Strategy
+- Wellness Ranch — Digital Marketing Plan
+- Visual Merchandising — The Changing Face of Retail
+- Used Car Price Analysis with R
+- Meridian CloudOps — B2B Pipeline Analytics Dashboard
+- Beige Theory — Shopify E-commerce Store (Ongoing)
+
+[Explore Digital Marketing Projects](digital-marketing.qmd){.btn .btn-outline-primary}
+
+[Explore Marketing Analytics Projects](marketing-analytics.qmd){.btn .btn-outline-primary}
+
+## Career Interests
+
+I am interested in professional opportunities that combine marketing analytics, brand strategy, social media marketing, and creative problem-solving.
+
+My goal is to leverage my interdisciplinary background to develop effective marketing strategies supported by consumer insights and quantitative analysis.

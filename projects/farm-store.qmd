@@ -1,0 +1,9 @@
+---
+title: "CPP Farm Store"
+description: "Omnichannel marketing strategy and customer journey optimization."
+categories: [Digital Marketing, E-commerce]
+---
+
+Omnichannel marketing strategy and customer journey optimization.
+
+[Explore the project](../digital-marketing.qmd)

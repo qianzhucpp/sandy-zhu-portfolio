@@ -1,5 +1,154 @@
 ---
 title: "Marketing Analytics Projects"
+subtitle: "Turning Data into Actionable Business Insights"
+toc: true
 ---
 
-Content coming soon.
+## Overview
+
+My marketing analytics projects demonstrate how quantitative analysis, data visualization, and business intelligence can support strategic decision-making.
+
+**Analytical Tools:** R, Tableau, Google Analytics 4, Looker Studio and Quarto.
+
+## 01. Used Car Price Analysis
+
+### Key Predictors of Used Car Prices in the U.S. Automotive Market
+
+**Tools:** R, RStudio, Quarto
+
+**Data Source:** Kaggle Car Prices Dataset
+
+### Project Overview
+
+Drawing on my professional experience in the automotive industry, this project examines how vehicle characteristics and market valuations are associated with used car selling prices.
+
+### Research Objectives
+
+- Examine the relationship between vehicle characteristics and selling prices.
+- Evaluate the relationship between Manheim Market Report (MMR) valuations and actual selling prices.
+- Identify key predictors of vehicle prices through multiple linear regression.
+
+### Analytical Methods
+
+- Data cleaning and preparation
+- Descriptive statistics
+- Data visualization
+- Correlation analysis
+- Multiple linear regression
+
+### Original Research Presentation
+
+![Used Car Price Analysis](images/used-car-analysis/Slide1.png){width="100%"}
+
+[Download Full PowerPoint Presentation](assets/used-car-analysis.pptx){.btn .btn-primary}
+
+### Selected Research Slides
+
+![Research Slide](images/used-car-analysis/Slide10.png){width="100%"}
+
+![Statistical Analysis](images/used-car-analysis/Slide15.png){width="100%"}
+
+![Research Results](images/used-car-analysis/Slide20.png){width="100%"}
+
+### Business Applications
+
+The analysis aims to support automotive dealerships in making informed purchasing decisions, developing pricing strategies, and reducing inventory investment risks.
+
+The reproducible analytical report, codebook, and Reveal.js presentation are currently being reconstructed from the original dataset.
+
+## 02. Meridian CloudOps
+
+### B2B Pipeline Analytics Dashboard
+
+**Tools:** Tableau, Business Intelligence, Data Visualization
+
+### Project Overview
+
+This project analyzes B2B sales pipeline performance across acquisition channels, product tiers, and customer segments.
+
+### Key Performance Indicators
+
+- Pipeline volume and win rate
+- Annual Recurring Revenue (ARR)
+- Customer Acquisition Cost (CAC)
+- Sales cycle duration
+- Account health scores
+- Customer renewal probability
+
+### Key Findings
+
+| Acquisition Channel | Win Rate |
+|---------------------|---------:|
+| Partner Referral | 38.7% |
+| Paid Digital | 11.6% |
+
+Partner referrals demonstrated stronger conversion performance than paid digital in the analyzed dataset.
+
+The findings highlight the importance of evaluating both pipeline volume and conversion efficiency when allocating marketing resources.
+
+### Interactive Tableau Dashboard
+
+[Explore Interactive Tableau Dashboard](https://public.tableau.com/app/profile/qian.zhu6271/viz/Tableau2QianZhu/Dashboard1){.btn .btn-primary target="_blank"}
+
+### Full Analytics Report
+
+<iframe src="assets/tableau-report.pdf" width="100%" height="750" title="Tableau Analytics Report" style="border:1px solid #DDD5CB;border-radius:8px;"></iframe>
+
+[Open Full Analytics Report](assets/tableau-report.pdf){.btn .btn-outline-primary target="_blank"}
+
+## 03. CPP Farm Store
+
+### Marketing Performance Dashboard
+
+**Tools:** Google Looker Studio
+
+**Project Type:** Team Project
+
+### Project Overview
+
+This project demonstrates how marketing dashboards can support performance measurement for an omnichannel retail business.
+
+### Key Metrics
+
+- Website traffic
+- Conversion rate
+- Revenue
+- Product performance
+- Customer engagement
+
+### Project Presentation
+
+![CPP Farm Store Omnichannel Strategy](images/farm-store/Slide1.png){width="100%"}
+
+[Download Full Project Presentation](assets/farm-store.pptx){.btn .btn-primary}
+
+::: {.callout-note}
+## Data Disclaimer
+
+The dashboard uses simulated data for educational purposes. The results do not represent actual CPP Farm Store business performance.
+:::
+
+## 04. Website Traffic Analytics
+
+### Google Analytics 4
+
+Google Analytics 4 has been successfully integrated into this portfolio website.
+
+The analysis focuses on:
+
+- Active users
+- Sessions
+- Page views
+- Traffic acquisition sources
+- Engagement rate
+- Average engagement time
+
+### Data Collection Status
+
+Initial real-time website activity has been verified through Google Analytics 4.
+
+Data collection is ongoing. Due to the limited observation period, initial findings will be interpreted as preliminary rather than representative of long-term website performance.
+
+## Analytics Philosophy
+
+My approach to marketing analytics combines quantitative methods, visual storytelling, and business interpretation to transform data into actionable insights.

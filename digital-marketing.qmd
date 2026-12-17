@@ -1,12 +1,14 @@
 ---
 title: "Digital Marketing Projects"
-subtitle: "Brand Strategy, E-commerce & Customer Experience"
+subtitle: "Brand Strategy, E-commerce and Customer Experience"
 toc: true
 ---
 
-This collection showcases my academic projects in brand strategy, digital marketing, e-commerce, and visual communication. Each project explores how creative marketing strategies can address business challenges and improve customer experiences.
+## Overview
 
-## CPP Farm Store
+This collection showcases my academic projects in brand strategy, digital marketing, e-commerce, and visual communication.
+
+## 01. CPP Farm Store
 
 ### Omnichannel Marketing Strategy
 
@@ -27,13 +29,23 @@ This project focuses on developing an integrated omnichannel marketing strategy 
 - Customer retention strategies
 - Marketing performance measurement
 
+### Project Presentation
+
+![CPP Farm Store](images/farm-store/Slide1.png){width="100%"}
+
+![Omnichannel Marketing Project](images/farm-store/Slide5.png){width="100%"}
+
+![Marketing Strategy](images/farm-store/Slide8.png){width="100%"}
+
+![Marketing Performance](images/farm-store/Slide11.png){width="100%"}
+
+[Download Full PowerPoint Presentation](assets/farm-store.pptx){.btn .btn-primary}
+
 ### Business Recommendations
 
 The proposed strategy aims to simplify online ordering, improve product visibility, and connect digital marketing activities with in-store pickup.
 
----
-
-## Wellness Ranch
+## 02. Wellness Ranch
 
 ### Integrated Digital Marketing Plan
 
@@ -54,13 +66,17 @@ This project develops a comprehensive digital marketing plan for Wellness Ranch,
 - Social media content planning
 - Website and SEO recommendations
 
+### Project Presentation
+
+<iframe src="assets/wellness-ranch.pdf" width="100%" height="650" title="Wellness Ranch Digital Marketing Plan"></iframe>
+
+[View Full Presentation](assets/wellness-ranch.pdf){.btn .btn-primary target="_blank"}
+
 ### Business Recommendations
 
 The proposed strategies aim to strengthen brand awareness, improve digital visibility, and increase community engagement among potential clients, volunteers, and donors.
 
----
-
-## Visual Merchandising
+## 03. Visual Merchandising
 
 ### The Changing Face of Retail
 
@@ -70,9 +86,7 @@ The proposed strategies aim to strengthen brand awareness, improve digital visib
 
 ### Project Overview
 
-This project explores the relationship between visual merchandising, brand perception, and the retail customer experience.
-
-Drawing on my background in interior design, I examine how physical retail environments communicate brand identity and influence consumer behavior.
+Drawing on my background in interior design, this project explores the relationship between visual merchandising, brand perception, and the retail customer experience.
 
 ### Areas of Analysis
 
@@ -83,13 +97,17 @@ Drawing on my background in interior design, I examine how physical retail envir
 - Visual brand identity
 - Retail customer experience
 
+### Project Presentation
+
+<iframe src="assets/visual-merchandising.pdf" width="100%" height="650" title="Visual Merchandising Presentation"></iframe>
+
+[View Full Presentation](assets/visual-merchandising.pdf){.btn .btn-primary target="_blank"}
+
 ### Practical Application
 
-The project applies visual merchandising principles to the CPP Farm Store and proposes opportunities to improve its retail environment.
+The project explores how visual merchandising principles can support the retail environment and customer experience.
 
----
-
-## Beige Theory
+## 04. Beige Theory
 
 ### Shopify E-commerce Store
 
