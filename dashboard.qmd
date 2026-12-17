@@ -1,5 +1,421 @@
 ---
-title: "Quarto Dashboard"
+title: "EFCU Member Insights Dashboard"
+author: "Qian (Sandy) Zhu"
+format:
+  dashboard:
+    theme: cosmo
+    orientation: rows
+    scrolling: true
+    css: styles.css
+execute:
+  echo: false
+  warning: false
+  message: false
 ---
 
-Content coming soon.
+```{r}
+library(tidyverse)
+library(gt)
+
+theme_set(
+  theme_minimal(base_size = 13)
+)
+
+brown <- "#705B49"
+taupe <- "#A89583"
+beige <- "#F5F1EB"
+cream <- "#FAF8F5"
+```
+
+# Member Overview
+
+## Row {height=25%}
+
+```{r}
+#| content: valuebox
+#| title: "Survey Respondents"
+
+list(
+  icon = "people",
+  color = "#705B49",
+  value = 128
+)
+```
+
+```{r}
+#| content: valuebox
+#| title: "Overall Member Rating"
+
+list(
+  icon = "star",
+  color = "#A89583",
+  value = "4.07 / 5"
+)
+```
+
+```{r}
+#| content: valuebox
+#| title: "Employee Proficiency"
+
+list(
+  icon = "person-check",
+  color = "#705B49",
+  value = "4.21 / 5"
+)
+```
+
+```{r}
+#| content: valuebox
+#| title: "Statement Understandability"
+
+list(
+  icon = "file-earmark-check",
+  color = "#A89583",
+  value = "97.7%"
+)
+```
+
+## Row {height=75%}
+
+### Operational Performance
+
+```{r}
+operations <- tibble(
+  Measure = c(
+    "Confidentiality",
+    "Loan Processing Speed",
+    "Meeting Member Needs",
+    "Application Simplicity"
+  ),
+  Mean = c(
+    3.945, 3.719,
+    3.594, 3.461
+  )
+)
+
+ggplot(
+  operations,
+  aes(
+    x = reorder(Measure, Mean),
+    y = Mean
+  )
+) +
+  geom_col(
+    fill = taupe,
+    width = 0.65
+  ) +
+  geom_text(
+    aes(label = sprintf("%.2f", Mean)),
+    hjust = -0.2
+  ) +
+  coord_flip() +
+  scale_y_continuous(
+    limits = c(0, 5.5),
+    breaks = 0:5
+  ) +
+  labs(
+    x = NULL,
+    y = "Mean Rating (1–5)"
+  )
+```
+
+### Statement Communication
+
+```{r}
+communication <- tibble(
+  Measure = c(
+    "Statement Frequency: About Right",
+    "Statements Understandable",
+    "Accounts Confidential"
+  ),
+  Percentage = c(
+    99 / 128,
+    125 / 128,
+    74 / 106
+  )
+)
+
+ggplot(
+  communication,
+  aes(
+    x = reorder(Measure, Percentage),
+    y = Percentage
+  )
+) +
+  geom_col(
+    fill = brown,
+    width = 0.65
+  ) +
+  geom_text(
+    aes(
+      label = scales::percent(
+        Percentage,
+        accuracy = 0.1
+      )
+    ),
+    hjust = -0.15
+  ) +
+  coord_flip() +
+  scale_y_continuous(
+    labels = scales::percent,
+    limits = c(0, 1.15)
+  ) +
+  labs(
+    x = NULL,
+    y = "Positive Responses"
+  )
+```
+
+# Financial Service Awareness
+
+## Row
+
+### Awareness and Usage by Service
+
+```{r}
+services <- tibble(
+  Service = c(
+    "Line of Credit Loans",
+    "New Car Loans",
+    "Signature Loans",
+    "Late Model Car Loans",
+    "Master Credit Card",
+    "Older Model Car Loans",
+    "IRA",
+    "Household Goods Loans",
+    "Christmas Club Account",
+    "Special Subaccounts",
+    "Recreational Loans",
+    "Share Collateralized Loans",
+    "IRA Loans",
+    "Regular Share Account"
+  ),
+  Awareness = c(
+    1, .961, .961, .906,
+    .883, .742, .727, .711,
+    .672, .641, .570, .461,
+    .391, .352
+  ),
+  Usage = c(
+    .375, .188, .148, .109,
+    .438, .0938, .227, .0859,
+    .0859, .0938, .102, .0156,
+    .0312, .102
+  )
+)
+
+services |>
+  mutate(
+    Service = reorder(
+      Service, Awareness
+    )
+  ) |>
+  pivot_longer(
+    c(Awareness, Usage),
+    names_to = "Measure",
+    values_to = "Percentage"
+  ) |>
+  ggplot(
+    aes(
+      x = Service,
+      y = Percentage,
+      fill = Measure
+    )
+  ) +
+  geom_col(
+    position = "dodge",
+    width = 0.7
+  ) +
+  coord_flip() +
+  scale_fill_manual(
+    values = c(
+      "Awareness" = brown,
+      "Usage" = taupe
+    )
+  ) +
+  scale_y_continuous(
+    labels = scales::percent
+  ) +
+  labs(
+    x = NULL,
+    y = "Percentage of Members",
+    fill = NULL
+  ) +
+  theme(
+    legend.position = "bottom"
+  )
+```
+
+## Row
+
+### Financial Service Insights
+
+- Line of credit loans have the highest awareness rate at 100%.
+- Master Credit Card has the highest usage rate at approximately 43.8%.
+- Regular share accounts have the lowest awareness rate at 35.2%.
+- The differences between awareness and usage suggest opportunities to investigate barriers to product adoption.
+
+# Key Drivers of Member Satisfaction
+
+## Row {height=25%}
+
+```{r}
+#| content: valuebox
+#| title: "Regression Sample"
+
+list(
+  icon = "people",
+  color = "#705B49",
+  value = 121
+)
+```
+
+```{r}
+#| content: valuebox
+#| title: "Explained Variance"
+
+list(
+  icon = "graph-up",
+  color = "#A89583",
+  value = "30.06%"
+)
+```
+
+```{r}
+#| content: valuebox
+#| title: "Significant Predictors"
+
+list(
+  icon = "check-circle",
+  color = "#705B49",
+  value = "3 of 4"
+)
+```
+
+## Row {height=75%}
+
+### Standardized Regression Coefficients
+
+```{r}
+drivers <- tibble(
+  Predictor = c(
+    "Loan Processing Speed",
+    "Meeting Member Needs",
+    "Confidentiality",
+    "Application Simplicity"
+  ),
+  Beta = c(
+    .340, .273, .176, -.074
+  ),
+  P_Value = c(
+    .000321, .000921,
+    .036472, .390138
+  )
+) |>
+  mutate(
+    Significant = if_else(
+      P_Value < .05,
+      "Significant",
+      "Not Significant"
+    )
+  )
+
+ggplot(
+  drivers,
+  aes(
+    x = reorder(Predictor, Beta),
+    y = Beta,
+    fill = Significant
+  )
+) +
+  geom_col(width = 0.65) +
+  geom_hline(
+    yintercept = 0,
+    linetype = "dashed"
+  ) +
+  geom_text(
+    aes(
+      label = sprintf("%.3f", Beta),
+      hjust = ifelse(
+        Beta >= 0, -0.15, 1.15
+      )
+    )
+  ) +
+  coord_flip() +
+  scale_fill_manual(
+    values = c(
+      "Significant" = brown,
+      "Not Significant" = "#D5CCC3"
+    )
+  ) +
+  scale_y_continuous(
+    expand = expansion(
+      mult = c(.25, .25)
+    )
+  ) +
+  labs(
+    x = NULL,
+    y = "Standardized Beta",
+    fill = NULL
+  ) +
+  theme(
+    legend.position = "bottom"
+  )
+```
+
+### Managerial Recommendations
+
+**1. Improve Loan Processing Efficiency**
+
+Loan processing speed demonstrates the strongest estimated positive association with overall member ratings.
+
+**2. Address Members' Financial Needs**
+
+Evaluate existing financial products and identify unmet member needs.
+
+**3. Strengthen Member Trust**
+
+Maintain effective financial information protection and communicate privacy policies clearly.
+
+**4. Monitor Application Experiences**
+
+Although application simplicity is not statistically significant in the regression model, it remains an operational consideration.
+
+The regression results represent statistical associations rather than causal effects.
+
+# About This Dashboard
+
+## Row
+
+### Project Background
+
+This dashboard presents selected findings from Case 31: Employees Federal Credit Union.
+
+The project demonstrates the application of marketing research, statistical analysis, data visualization, and managerial interpretation.
+
+### Analytical Methods
+
+- Descriptive statistics
+- Financial service awareness analysis
+- Hypothesis testing
+- Reliability and factor analysis
+- Multiple linear regression
+
+### Data and Methodology
+
+The original academic survey contains 128 respondents.
+
+The dashboard uses aggregate statistics from previously completed Case 31 analyses rather than publishing individual respondent records.
+
+Sample sizes vary by analysis. The confidentiality communication measure uses 106 valid responses, while the multiple regression uses 121 complete observations.
+
+Regression results use conventional OLS inference and should be interpreted cautiously given departures from residual normality.
+
+### Supporting Research Reports
+
+- [Case 31 Data Analysis](https://qianzhucpp.github.io/case31/IC11-2-Case31-Summary-Qian-Zhu.html)
+- [Multiple Regression Analysis](https://qianzhucpp.github.io/case31/IC-Case31-H5a-H5d-Qian-Zhu.html)
+- [Measurement Model Assessment](https://qianzhucpp.github.io/case31/M13-Case31-Measurement-Model-Qian-Zhu.html)
+- [Case 31 GitHub Repository](https://github.com/qianzhucpp/case31)
+
+[Return to Portfolio Home](index.html)
